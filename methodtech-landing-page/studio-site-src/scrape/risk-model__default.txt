@@ -1,0 +1,346 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Understand factor regimes. Diagnose every stock. 
+MethodTech’s Risk Model dashboard gives investment teams a deep view of how factors behave over time and how those factors explain stock-level returns and risks. Track long-term factor performance, volatility, drawdowns, and correlations, then drill down into every listed company to understand its factor exposures, idiosyncratic risk, predicted risk, and return decomposition.
+Risk is not just a portfolio number. It starts with the behaviour of underlying factors and how each stock loads onto them.
+MethodTech’s Risk Model dashboard helps teams study the market through a factor lens. Users can analyse long-term returns across style and industry factors, compare factor volatility, review maximum drawdowns, study factor correlations on any date, and track how those correlations evolve through time.
+The same framework extends to the stock level. For every listed entity, MethodTech shows how much of the stock’s risk comes from systematic factor exposure versus idiosyncratic risk. It also decomposes historical stock returns into factor-driven and stock-specific components, helping teams understand whether performance came from beta, momentum, value, growth, industry exposure, or true stock-specific movement.
+This turns the Risk Model into a practical research and diagnostics layer for PMs, analysts, quant teams, and risk teams. It helps them understand factor regimes, compare stocks through a common risk lens, and separate what the market rewarded from what the company itself delivered.
+<H2> Key Features
+<H2> Efficacies
+[IMG https://framerusercontent.com/images/hPuHOVKHKe4Rd5Dm0iRT9HMAo.png]
+Factor Performance Summary
+Analyse factor performance across Market, Style, and Industry factors to identify which factors contributed positively or negatively over the selected period.
+Track factor return trends over time and update the chart to compare changing factor behaviour, regime shifts, and relative performance across factors.
+[IMG https://framerusercontent.com/images/lJO7DJWxXIDxWd86UW6M45WsZ4M.png]
+Return Decomposition
+Break stock returns into factor-driven and idiosyncratic components to identify which factors contributed positively or negatively to performance.
+Select a stock from the Return Decomposition table to update the chart and track how factor contributions evolved over time.
+Download raw decomposition data for further analysis, reporting, and validation of factor and stock-specific return drivers.
+[IMG https://framerusercontent.com/images/9QPtbxVVuvgr3hyXS97DeDZnGXM.png]
+Stock Risk Summary
+Select and compare multiple stocks to analyse Total, Factor, and Idiosyncratic risk side by side through a single risk summary table.
+Add or remove stocks from the selection set to instantly update risk metrics and identify which securities carry the highest systematic and stock-specific risk.
+[IMG https://framerusercontent.com/images/8Hplhd4QPHHjBMdoOhBSSJA8.png]
+Factor Correlation
+Analyse factor correlation matrices to identify factors that move together, offset one another, or create concentrated portfolio exposures.
+Track changes in factor correlations over time to understand shifting market regimes and evolving relationships between risk factors.
+Metric
+Num Obs.
+Mean
+Median
+Min
+Max
+P05
+P25
+P75
+P95
+Rsquared
+3568
+0.47
+0.45
+0.09
+0.94
+0.25
+0.35
+0.58
+0.77
+Adjusted Rsquared
+3568
+0.45
+0.42
+0.05
+0.94
+0.22
+0.32
+0.56
+0.75
+Factor Type
+Factor Name
+CAGR
+Annualized Volatility
+Sharpe Ratio
+TStat
+TStat (HAC)
+Market
+MARKET
+16.4%
+16.1%
+1.03
+3.86
+3.67
+Style
+BETA
+2.4%
+6.5%
+0.39
+1.46
+1.55
+Style
+DIVYIELD
+-0.8%
+3.1%
+-0.26
+-0.98
+-1.04
+Style
+EARNVAR
+0.7%
+2.8%
+0.26
+0.98
+1.00
+Style
+EARNYIELD
+2.6%
+3.3%
+0.79
+2.98
+3.31
+Style
+GROWTH
+1.0%
+2.9%
+0.35
+1.30
+1.39
+Style
+LEVERAGE
+-0.0%
+3.0%
+0.01
+0.03
+Style
+LIQUIDITY
+2.2%
+4.0%
+0.58
+2.17
+2.31
+Style
+LOWVOL
+8.3%
+5.0%
+1.63
+6.15
+6.31
+Style
+LTMOM
+11.6%
+4.4%
+2.53
+9.53
+8.60
+Style
+PROFIT
+1.2%
+3.4%
+0.36
+1.35
+1.41
+Style
+SIZE
+0.8%
+4.8%
+0.20
+0.75
+0.73
+Style
+STREV
+11.0%
+4.6%
+2.29
+8.61
+7.80
+Style
+VALUE
+1.1%
+4.4%
+0.26
+0.99
+0.89
+Industry
+AERODEF
+1.3%
+25.9%
+0.18
+0.67
+0.65
+Industry
+AUTOCOMP
+3.8%
+10.6%
+0.40
+1.51
+1.47
+Industry
+AUTOMOBL
+1.6%
+13.6%
+0.19
+0.70
+0.69
+Industry
+BANKS
+-6.9%
+10.9%
+-0.60
+-2.26
+-2.16
+Industry
+BUSINSERV
+-5.0%
+16.6%
+-0.23
+-0.86
+-0.81
+Industry
+CAPGOODS
+2.9%
+9.5%
+0.35
+1.32
+1.27
+Industry
+CHEMICALS
+2.9%
+8.8%
+0.37
+1.38
+1.39
+Industry
+CONSUMDISC
+-1.7%
+8.8%
+-0.15
+-0.57
+Industry
+CONSUMDUR
+1.2%
+14.6%
+0.16
+0.58
+0.59
+Industry
+CONSUMSTAP
+-1.9%
+10.9%
+-0.13
+-0.48
+Industry
+FINLSERV
+-0.7%
+9.0%
+-0.03
+-0.12
+-0.13
+Industry
+HEALTHCARE
+6.6%
+14.4%
+0.51
+1.93
+1.90
+Industry
+ITSERVIC
+-2.5%
+17.3%
+-0.06
+-0.23
+-0.21
+Industry
+MATERIALS
+0.3%
+12.9%
+0.09
+0.33
+0.31
+Industry
+METMINING
+0.2%
+16.2%
+0.09
+0.34
+0.33
+Industry
+MISCELLAN
+-12.7%
+20.6%
+-0.56
+-2.09
+-1.67
+Industry
+OILGAS
+-5.3%
+14.4%
+-0.30
+-1.14
+-1.17
+Industry
+PHARMA
+3.9%
+13.0%
+0.36
+1.36
+1.17
+Industry
+POWERGEN
+-3.6%
+17.2%
+-0.13
+0.48
+-0.46
+Industry
+REALESTATE
+-4.0%
+15.0%
+-0.20
+-0.74
+-0.75
+Industry
+SOFTWARE
+-0.8%
+15.9%
+0.03
+0.10
+0.09
+Industry
+TECHCOMP
+-3.1%
+16.4%
+-0.11
+-0.41
+-0.43
+Industry
+TELECOM
+-3.5%
+20.8%
+-0.07
+-0.25
+-0.26
+Industry
+TRADDIST
+8.1%
+26.5%
+0.43
+1.60
+1.49
+Industry
+TRANSPORT
+3.3%
+14.2%
+0.30
+1.13
+1.21
+Industry
+UTILITIES
+-2.3%
+12.7%
+-0.12
+-0.46
+-0.44

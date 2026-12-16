@@ -1,0 +1,58 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform 
+MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making.
+Scheme Analytics
+Basket Builder
+Build New Screen/Factor
+[VIDEO https://framerusercontent.com/assets/ksgj85xsAgQ8zwfuF0SSmo791KI.mp4]
+The Scheme Analytics workflow enables investment teams to evaluate the mutual fund universe using institutional-grade analytics, decomposition frameworks, and benchmark-relative diagnostics. Rather than relying only on trailing returns or category rankings, the screening environment combines return analysis, risk decomposition, performance ratios, and factor exposure analytics into a unified comparative framework.
+<H2> Key Features
+[IMG https://framerusercontent.com/images/fL05er1ROaJoa7LQnag88zbbdg.png]
+Six-Dimension Fund Comparison
+Move across
+Overview
+(benchmark, AUM, expense ratio, turnover, fund manager, inception date),
+Returns
+(1M/3M/YTD/1Y/3Y/5Y/SI returns, rolling returns, quartile rank, benchmark-relative and category-consistency metrics), and
+Performance Ratios
+(Sharpe, Sortino, Treynor, and rolling hit-rate across 1Y/3Y/5Y/SI horizons).
+Go deeper with
+Risk Decomposition
+(beta, total predicted risk, and market / style / industry / idiosyncratic risk contribution),
+Return Decomposition
+(market, style, industry, and dividend attribution), and
+Factor Exposures
+across 11 institutional-style factors — growth, momentum, value, quality, size, liquidity, and more.
+From Research Straight into Construction
+Every scheme row carries a one-click
+"+ Add to Basket"
+button, and a running Basket Builder toggle shows how many funds you've shortlisted at any point.
+Move from
+screening
+to
+portfolio construction
+without losing context, selected funds, filters, and screens carry through into
+Basket Builder
+.
+[IMG https://framerusercontent.com/images/0UDDiE2xEgJ1p0dGPrOyJO6mt2o.png]
+Main & Active Views
+Every tab except Overview has two views - Main shows the main portfolio’s performance and metrics.
+Active shows the active performance and metrics of the selected schemes relative to the benchmark, helping users assess their performance against the official benchmark of the Mutual Fund Scheme.
+[IMG https://framerusercontent.com/images/Je1cuSbhtoZ8RwnNWc1fPDlcsVw.png]
+Filter, Search & Save Your Own Screens
+Narrow the universe instantly with AMC/fund-name search, category filters, and a fund-house dropdown — then open the Custom Fund Screener to build a named, saved view.
+Pick exactly the
+columns you need
+from any tab,
+save the screen
+, and it becomes reusable from the
+Custom Fund Screens
+dropdown — turning ad hoc research into a
+repeatable workflow
+your whole team can use.

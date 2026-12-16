@@ -1,0 +1,10 @@
+const {chromium}=require('/auto/scratch/asaoji/home/delphos/Packages/node/lib/node_modules/@playwright/cli/node_modules/playwright-core');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()==='error')console.log('console',m.text().slice(0,200))});
+p.on('response',r=>{if(r.status()>=400)console.log('404',r.url())});
+await p.goto('http://localhost:8811/index.html');await p.waitForTimeout(7000);
+await p.screenshot({path:process.argv[2]+'/shots/c-0.png'});
+await p.mouse.wheel(0,320);await p.waitForTimeout(3000);await p.screenshot({path:process.argv[2]+'/shots/c-1.png'});
+await p.waitForTimeout(8000);await p.screenshot({path:process.argv[2]+'/shots/c-2.png'});
+console.log('title',await p.evaluate(()=>document.querySelector('#hero-title').textContent));
+await b.close()})();

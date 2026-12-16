@@ -1,0 +1,61 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Turn investment ideas into testable signals. 
+Alpha Machine helps investment teams move from idea generation to systematic validation. Build screens, create scoring rules, rank stocks, test signals, and convert investment logic into reusable factors that can flow into Strategy Builder and Portfolio Construction.
+Good investment ideas often start as judgment. Alpha Machine turns that judgment into a structured, testable process.
+Teams can define a universe, select relevant data, build screening logic, rank securities, and validate whether a signal behaves as expected. The workflow is transparent and editable, allowing users to understand exactly how every output was created.
+For advanced users, Code Editor sits inside Alpha Machine as the factor engineering environment. It gives teams direct access to MethodTech’s data layer, allowing them to combine datasets, apply custom logic, write conditional rules, and create reusable factors without being limited by predefined templates.
+Screener/Factor
+Code Editor
+Upload Factors
+Alpha Model
+Upload Factors enables teams to import proprietary research and external alpha signals into MethodTech, converting them into reusable factors that can be integrated directly into Alpha Models, Portfolio Construction, and Strategy Builder workflows.
+<H2> Key Features
+[IMG https://framerusercontent.com/images/as406nCdv6j3S55751C5zI3Iwkg.png]
+Upload External Alpha Signals
+Import proprietary factors and alpha signals directly into MethodTech using CSV or ZIP files.
+Assign a name, description, and upload structured datasets using the platform template.
+Bring externally developed research, vendor datasets, or internally generated signals into the same research environment used across Alpha Machine.
+[IMG https://framerusercontent.com/images/vf1SbqHgnxtjQ8zn4YMDTcy9g.png]
+Validate Data Structure
+Use the built-in template and example format to ensure uploaded factors follow the required structure and security mapping.
+Review date, symbol, and alpha values before submission.
+Standardised validation reduces data inconsistencies and ensures uploaded factors can be used reliably across downstream workflows.
+[IMG https://framerusercontent.com/images/7ldFcM5E0UH8I9TYR49gPBOix7k.png]
+Create Reusable Research Assets
+Save uploaded factors as reusable alpha signals within MethodTech.
+Once uploaded, factors become part of the research library and can be managed alongside platform-generated signals.
+Maintain a central repository of proprietary research that can be reused across multiple strategies, portfolios, and modelling workflows.
+[IMG https://framerusercontent.com/images/I2YknpDqv56cjWTydYIDcoqUyqo.png]
+Use Uploaded Factors Across Alpha Machine
+Combine uploaded factors with system factors, custom factors, screens, and alpha models throughout the investment process.
+External signals become first-class inputs inside the platform.
+Move seamlessly from factor upload to model building, portfolio construction, and strategy development without rebuilding or reformatting datasets.
+[IMG https://framerusercontent.com/images/VE32bNrNwYUQV2xQtHFHw3Le6gg.png]
+Build Your Universe
+Define the investment universe by selecting parent universes, sector filters, industry classifications, and portfolio weighting methodologies to ensure research is performed on the appropriate opportunity set.
+Refine the investable universe using configurable filters and constraints before screening, factor construction, and alpha model development.
+[IMG https://framerusercontent.com/images/DmoQh3cnpNe72wP723vNcjSd0.png]
+Create Screening Rules
+Build custom stock screens using MethodTech's library of financial metrics, technical indicators, style factors, and risk characteristics to identify securities that match specific investment criteria.
+Combine multiple screening conditions using logical operators and reusable templates to create transparent, repeatable research workflows.
+[IMG https://framerusercontent.com/images/8Hppcf6trTS1F5flk442AiEieM.png]
+Build Factor Scores
+Create proprietary alpha factors by combining multiple metrics, transformations, and scoring methodologies into a single ranked investment signal.
+Use custom score equations to standardise inputs, assign relative importance to factors, and construct reusable signals that can be deployed across the investment process.
+[IMG https://framerusercontent.com/images/YRl7l98UwFlTcnmc6iGw9vOpovQ.png]
+Validate & Test Results
+Review screening results, portfolio statistics, and benchmark comparisons to understand the characteristics of the generated universe before deployment.
+Analyse risk, concentration, factor exposures, and portfolio attributes through connected summaries and validation tools before saving factors.
+<H2> How MethodTech Is Different
+[IMG https://framerusercontent.com/images/bJsxdajEnrPlCsWfBGYcFw8bw.png]
+Proprietary Metrics Library
+Access institutional-style metrics, factor exposures, risk characteristics, technical indicators, and proprietary research variables that go beyond traditional screening platforms.
+[IMG https://framerusercontent.com/images/MsLBgIXX5jBpr7tTSxFH7jkEa8.png]
+Custom Score Equations
+Combine multiple metrics into custom scoring models using standardisation, transformations, and ranking methodologies to create proprietary alpha signals.

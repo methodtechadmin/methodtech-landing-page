@@ -1,0 +1,104 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform 
+MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making.
+Scheme Analytics
+Basket Builder
+Build New Screen/Factor
+[VIDEO https://framerusercontent.com/assets/ksgj85xsAgQ8zwfuF0SSmo791KI.mp4]
+The Basket Builder enables users to construct, analyse, and evaluate weighted mutual fund portfolios using portfolio-level analytics and comparative diagnostics. The workflow allows users to combine multiple mutual funds into a single basket, assign allocation weights, configure benchmark context, and analyse how the blended portfolio behaves across returns, holdings correlation, risk decomposition, factor exposures, and holdings structure.
+Static Allocation
+Optimized Allocation
+Analytics Workspace
+<H2> Key Features
+Settings
+Define your
+Universe
+first — pick funds individually or by category (Standard), or hand off directly from a saved
+MF Screener
+result so only pre-vetted funds are eligible.
+Set the boundaries with
+Constraints
+(max capital, position limits, position size bounds, portfolio risk budget, beta and factor exposure limits, and more) and tell the engine what to optimise for with
+Objectives
+— benchmark tracking, risk minimisation, alpha maximisation, factor exposure targets, and others — then let the optimisation engine determine the allocation.
+Run
+Compute One Day
+for a fast single-date snapshot, or
+Run Analytics
+across a full date range to see how the optimised basket would have behaved historically.
+Constraints
+Objectives
+[IMG https://framerusercontent.com/images/INWUQ7PpRmAwe60k0ovwI7RNFdg.png]
+Maximum Capital
+Define the total capital available for portfolio construction and control the amount of capital deployed by the optimizer.
+Configure leverage, cash requirements, and net exposure limits to support long-only, long-short, and benchmark-aware strategies.
+[IMG https://framerusercontent.com/images/PgTzXR75bt7QW8DNBx5sVcCFxXs.png]
+Maximum Number of Positions Constraint
+Control portfolio breadth
+by specifying the maximum number of securities that can be included in the portfolio. This helps maintain a focused investment universe and prevents excessive diversification beyond the desired portfolio size.
+Enter a
+Maximum Number of Positions
+value to define the upper limit of holdings that the optimizer can allocate capital to. During portfolio construction, the strategy will ensure the final portfolio does not exceed the specified number of positions.
+[IMG https://framerusercontent.com/images/2NYKsolBLtP1teOYCx6NeGCTA.png]
+Position Size Bounds
+Control position sizes using Notional, Volume, or Market Capitalisation-based limits
+,
+with configurable minimum and maximum bounds to manage concentration, liquidity, and portfolio capacity requirements.
+Apply portfolio-wide defaults, category and bucket-level overrides, and stock-specific constraints, while Active mode enables position limits to be managed relative to a benchmark through configurable overweight and underweight ranges.
+[IMG https://framerusercontent.com/images/encrk9rntXGPmFGQeI5VL8AGmCU.png]
+Portfolio Risk Budget Constraint
+Control 'Risk Types' portfolio risk by defining explicit risk budgets within the optimization process.
+Set risk limits as absolute percentages to ensure portfolio risk remains aligned with investment mandates and target risk levels.
+Use Active Mode to manage risk relative to a benchmark.
+Selecting
+Relative to Benchmark
+enables benchmark selection and allows risk budgets to be defined as active risk limits, helping control portfolio deviations while maintaining benchmark-aware positioning.
+[IMG https://framerusercontent.com/images/oCPfU0RsTYFIGXomlz1JxxdIrM.png]
+Beta Exposure Constraint
+Set maximum portfolio beta limits to control sensitivity to broader market movements and manage overall systematic risk exposure.
+This helps ensure portfolios remain aligned with targeted market exposure and investment mandates.
+Enable Active Mode to manage beta relative to a benchmark rather than on an absolute basis.
+When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active beta and limit unintended market exposure relative to the chosen benchmark.
+[IMG https://framerusercontent.com/images/8NVTCnpBT0inEk3kGtuTvhzBVQ.png]
+Factor Exposure Constraint
+Control exposure using individual Factors, Factor Groups, Screener Factors, or User Created Factors.
+Available selections update dynamically based on the chosen category, including custom screeners and factors created in Alpha Machine.
+Define upper and lower exposure bounds for multiple factors and combine them within a single constraint table
+, allowing style, sector, screener, and custom factor exposures to be managed from one framework.
+Enable Active Mode to manage factor exposures relative to a benchmark.
+When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active factor bets and benchmark-relative exposures.
+[IMG https://framerusercontent.com/images/9neKbJeQttuTv2ul1fy49qQcQ.png]
+Sub-Portfolio Capital Constraint (Long-Only Portfolios)
+Allocate capital across specific Categories and Buckets, such as Market Cap, Sector, Industry, or other portfolio classifications.
+Define lower and upper allocation bounds to control how capital is distributed across different segments of the portfolio.
+Add multiple Category–Bucket combinations within a single constraint
+, allowing portfolios to enforce allocation targets across several dimensions simultaneously while maintaining diversification and portfolio construction objectives.
+Enable Active Mode to manage allocations relative to a benchmark.
+When Active Mode is selected, a benchmark selector becomes available, allowing category and bucket allocations to be controlled based on active weights versus the chosen benchmark.
+[IMG https://framerusercontent.com/images/8DS06YyEcgYUwBAGTUSwCXr1mfk.png]
+Single Name Idiosyncratic Contribution
+Control the amount of stock-specific risk contributed by individual securities within the portfolio.
+Define portfolio-level idiosyncratic risk budgets, maximum contribution limits, and lower/upper exposure bounds to prevent excessive dependence on individual holdings.
+Apply constraints at both the Category–Bucket and individual stock level.
+Users can add multiple Category–Bucket combinations, with each entry added to a centralized constraint table. Multiple stock-specific overrides can also be created to enforce tighter limits on selected securities.
+Enable Active Mode to manage idiosyncratic risk relative to a benchmark.
+When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to constrain active stock-specific risk and benchmark-relative idiosyncratic exposures.
+[IMG https://framerusercontent.com/images/2w5qXjxlDPxtXWfIPmbdkXBlkA.png]
+Category Selection Constraint
+Control category representation within the portfolio
+by selecting a specific
+Category
+and defining the maximum number of securities that can be allocated to it. This helps prevent over-concentration in a single category and supports better diversification.
+For each selected category, configure separate limits for
+Overall
+,
+Long
+, and
+Short
+positions. This allows the portfolio to maintain different exposure thresholds across long-short strategies while ensuring category-level allocation remains within the desired range.

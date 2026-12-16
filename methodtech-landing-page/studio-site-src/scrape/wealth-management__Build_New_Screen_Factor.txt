@@ -1,0 +1,38 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform 
+MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making.
+Scheme Analytics
+Basket Builder
+Build New Screen/Factor
+[VIDEO https://framerusercontent.com/assets/ksgj85xsAgQ8zwfuF0SSmo791KI.mp4]
+Create custom stock screens and proprietary factors using MethodTech's research library, screening engine, and factor modelling framework. Define investment universes, apply screening rules, combine metrics into scoring models, and evaluate results before deployment.
+<H2> Key Features
+[IMG https://framerusercontent.com/images/rSP28C3ekGl6ZUEDLWoSzuAmDw.png]
+Build Your Universe
+Define the investment universe by selecting parent universes, sector filters, industry classifications, and portfolio weighting methodologies to ensure research is performed on the appropriate opportunity set.
+Refine the investable universe using configurable filters and constraints before screening, factor construction, and alpha model development.
+[IMG https://framerusercontent.com/images/HHLJRCXdJeBXfRRwSbF3tTnhaO4.png]
+Create Screening Rules
+Build custom stock screens using MethodTech's library of financial metrics, technical indicators, style factors, and risk characteristics to identify securities that match specific investment criteria.
+Combine multiple screening conditions using logical operators and reusable templates to create transparent, repeatable research workflows.
+[IMG https://framerusercontent.com/images/0c3hpN6xMZWxtx6Nnh3OTUPTxI.png]
+Build Factor Scores
+Create proprietary alpha factors by combining multiple metrics, transformations, and scoring methodologies into a single ranked investment signal.
+Use custom score equations to standardise inputs, assign relative importance to factors, and construct reusable signals that can be deployed across the investment process.
+[IMG https://framerusercontent.com/images/rSP28C3ekGl6ZUEDLWoSzuAmDw.png]
+Validate & Test Results
+Review screening results, portfolio statistics, and benchmark comparisons to understand the characteristics of the generated universe before deployment.
+Analyse risk, concentration, factor exposures, and portfolio attributes through connected summaries and validation tools before saving factors.
+<H2> How MethodTech Is Different
+[IMG https://framerusercontent.com/images/K98E6ggZFQwuvMqoR623LyQd4g.png]
+Proprietary Metrics Library
+Access institutional-style metrics, factor exposures, risk characteristics, technical indicators, and proprietary research variables that go beyond traditional screening platforms.
+[IMG https://framerusercontent.com/images/MsLBgIXX5jBpr7tTSxFH7jkEa8.png]
+Custom Score Equations
+Combine multiple metrics into custom scoring models using standardisation, transformations, and ranking methodologies to create proprietary alpha signals.

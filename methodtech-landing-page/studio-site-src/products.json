@@ -1,0 +1,1380 @@
+[
+ {
+  "id": "risk-model",
+  "name": "Risk Model",
+  "headline": "Understand factor regimes. Diagnose every stock.",
+  "intro": [
+   "MethodTech’s Risk Model dashboard gives investment teams a deep view of how factors behave over time and how those factors explain stock-level returns and risks. Track long-term factor performance, volatility, drawdowns, and correlations, then drill down into every listed company to understand its factor exposures, idiosyncratic risk, predicted risk, and return decomposition.",
+   "Risk is not just a portfolio number. It starts with the behaviour of underlying factors and how each stock loads onto them.",
+   "MethodTech’s Risk Model dashboard helps teams study the market through a factor lens. Users can analyse long-term returns across style and industry factors, compare factor volatility, review maximum drawdowns, study factor correlations on any date, and track how those correlations evolve through time.",
+   "The same framework extends to the stock level. For every listed entity, MethodTech shows how much of the stock’s risk comes from systematic factor exposure versus idiosyncratic risk. It also decomposes historical stock returns into factor-driven and stock-specific components, helping teams understand whether performance came from beta, momentum, value, growth, industry exposure, or true stock-specific movement.",
+   "This turns the Risk Model into a practical research and diagnostics layer for PMs, analysts, quant teams, and risk teams. It helps them understand factor regimes, compare stocks through a common risk lens, and separate what the market rewarded from what the company itself delivered."
+  ],
+  "pages": [
+   {
+    "id": "overview",
+    "name": "Risk Model Dashboard",
+    "desc": "MethodTech’s Risk Model dashboard gives investment teams a deep view of how factors behave over time and how those factors explain stock-level returns and risks. Track long-term factor performance, volatility, drawdowns, and correlations, then drill down into every listed company to understand its factor exposures, idiosyncratic risk, predicted risk, and return decomposition.",
+    "video": "https://youtu.be/3y6uaNg_Z4A",
+    "variants": [
+     {
+      "id": "efficacies",
+      "label": "Efficacies",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/hPuHOVKHKe4Rd5Dm0iRT9HMAo.png",
+        "title": "Factor Performance Summary",
+        "body": [
+         "Analyse factor performance across Market, Style, and Industry factors to identify which factors contributed positively or negatively over the selected period.",
+         "Track factor return trends over time and update the chart to compare changing factor behaviour, regime shifts, and relative performance across factors."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/lJO7DJWxXIDxWd86UW6M45WsZ4M.png",
+        "title": "Return Decomposition",
+        "body": [
+         "Break stock returns into factor-driven and idiosyncratic components to identify which factors contributed positively or negatively to performance.",
+         "Select a stock from the Return Decomposition table to update the chart and track how factor contributions evolved over time.",
+         "Download raw decomposition data for further analysis, reporting, and validation of factor and stock-specific return drivers."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/9QPtbxVVuvgr3hyXS97DeDZnGXM.png",
+        "title": "Stock Risk Summary",
+        "body": [
+         "Select and compare multiple stocks to analyse Total, Factor, and Idiosyncratic risk side by side through a single risk summary table.",
+         "Add or remove stocks from the selection set to instantly update risk metrics and identify which securities carry the highest systematic and stock-specific risk."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8Hplhd4QPHHjBMdoOhBSSJA8.png",
+        "title": "Factor Correlation",
+        "body": [
+         "Analyse factor correlation matrices to identify factors that move together, offset one another, or create concentrated portfolio exposures.",
+         "Track changes in factor correlations over time to understand shifting market regimes and evolving relationships between risk factors."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-risk-model.jpg"
+   }
+  ]
+ },
+ {
+  "id": "alpha-machine",
+  "name": "Alpha Machine",
+  "headline": "Turn investment ideas into testable signals.",
+  "intro": [
+   "Alpha Machine helps investment teams move from idea generation to systematic validation. Build screens, create scoring rules, rank stocks, test signals, and convert investment logic into reusable factors that can flow into Strategy Builder and Portfolio Construction.",
+   "Good investment ideas often start as judgment. Alpha Machine turns that judgment into a structured, testable process.",
+   "Teams can define a universe, select relevant data, build screening logic, rank securities, and validate whether a signal behaves as expected. The workflow is transparent and editable, allowing users to understand exactly how every output was created.",
+   "For advanced users, Code Editor sits inside Alpha Machine as the factor engineering environment. It gives teams direct access to MethodTech’s data layer, allowing them to combine datasets, apply custom logic, write conditional rules, and create reusable factors without being limited by predefined templates."
+  ],
+  "pages": [
+   {
+    "id": "screener-factor",
+    "name": "Screener/Factor",
+    "desc": "Create custom stock screens and proprietary factors using MethodTech's research library, screening engine, and factor modelling framework. Define investment universes, apply screening rules, combine metrics into scoring models, and evaluate results before deployment.",
+    "video": "https://youtu.be/RS-rj-Xn5jI",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/VE32bNrNwYUQV2xQtHFHw3Le6gg.png",
+        "title": "Build Your Universe",
+        "body": [
+         "Define the investment universe by selecting parent universes, sector filters, industry classifications, and portfolio weighting methodologies to ensure research is performed on the appropriate opportunity set.",
+         "Refine the investable universe using configurable filters and constraints before screening, factor construction, and alpha model development."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/DmoQh3cnpNe72wP723vNcjSd0.png",
+        "title": "Create Screening Rules",
+        "body": [
+         "Build custom stock screens using MethodTech's library of financial metrics, technical indicators, style factors, and risk characteristics to identify securities that match specific investment criteria.",
+         "Combine multiple screening conditions using logical operators and reusable templates to create transparent, repeatable research workflows."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8Hppcf6trTS1F5flk442AiEieM.png",
+        "title": "Build Factor Scores",
+        "body": [
+         "Create proprietary alpha factors by combining multiple metrics, transformations, and scoring methodologies into a single ranked investment signal.",
+         "Use custom score equations to standardise inputs, assign relative importance to factors, and construct reusable signals that can be deployed across the investment process."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/YRl7l98UwFlTcnmc6iGw9vOpovQ.png",
+        "title": "Validate & Test Results",
+        "body": [
+         "Review screening results, portfolio statistics, and benchmark comparisons to understand the characteristics of the generated universe before deployment.",
+         "Analyse risk, concentration, factor exposures, and portfolio attributes through connected summaries and validation tools before saving factors."
+        ]
+       }
+      ]
+     }
+    ],
+    "different": [
+     {
+      "img": "https://framerusercontent.com/images/bJsxdajEnrPlCsWfBGYcFw8bw.png",
+      "title": "Proprietary Metrics Library",
+      "body": [
+       "Access institutional-style metrics, factor exposures, risk characteristics, technical indicators, and proprietary research variables that go beyond traditional screening platforms."
+      ]
+     },
+     {
+      "img": "https://framerusercontent.com/images/MsLBgIXX5jBpr7tTSxFH7jkEa8.png",
+      "title": "Custom Score Equations",
+      "body": [
+       "Combine multiple metrics into custom scoring models using standardisation, transformations, and ranking methodologies to create proprietary alpha signals."
+      ]
+     }
+    ],
+    "thumb": "media/tour-alpha-machine.jpg"
+   },
+   {
+    "id": "code-editor",
+    "name": "Code Editor",
+    "desc": "Code Editor is Alpha Machine's factor engineering environment. It provides direct access to MethodTech's data layer, allowing teams to combine datasets, apply custom logic, and create reusable factors without being constrained by predefined templates.",
+    "video": "https://youtu.be/RS-rj-Xn5jI",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/ZLJ6zW72KpkwOAzkWqE2ZKpIZM.png",
+        "title": "Configure Development Environment",
+        "body": [
+         "Launch isolated coding sessions by selecting development branches, compute resources, and workspace configurations before entering the IDE.",
+         "Separate experimentation and production workflows through dedicated environments that support safe factor development and testing."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/XkN27sZrc1SMADLNFhv5KIwWNo.png",
+        "title": "Access MethodTech Data",
+        "body": [
+         "Access market data, financial datasets, corporate actions, and security-level metadata directly through MethodTech's integrated data layer.",
+         "Work with consistent data sources and identifiers that remain aligned across Alpha Machine, Risk Model, and Portfolio workflows."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/PAaaBN4FT57hUQBNDa5jDG4l28.png",
+        "title": "AI-Assisted Factor Development",
+        "body": [
+         "Accelerate research and experimentation using the integrated AI Agent, helping users structure workflows, explore ideas, and iterate on factor logic more efficiently while maintaining full control over the development process.",
+         "Combine AI-assisted workflows with direct access to MethodTech’s data infrastructure, enabling faster movement from raw data and custom logic to reusable factors that can be deployed across Strategy Builder, Portfolio Construction, and Alpha Machine."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/ZFI371uu82R9x39YkrvP339MEaM.png",
+        "title": "Engineer Custom Logic",
+        "body": [
+         "Apply custom filtering, ranking, scoring, aggregation, and normalisation to transform raw data into investment signals.",
+         "Develop factors without being constrained by predefined templates, workflows, or visual builders."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/0Ql97Ab0y2BdyaMqWYMNhnuSkEg.png",
+        "title": "Build Reusable Factors",
+        "body": [
+         "Once developed in Code Editor, factors can be seamlessly reused across the platform’s research, portfolio construction, and optimization workflows.",
+         "Create modular building blocks that support screening, portfolio construction, strategy development, and quantitative research."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/fokxrAewCVpsxO108v49J5iuNeE.png",
+        "title": "Validate & Deploy",
+        "body": [
+         "Validate factor outputs across different scenarios, review data quality, and verify that research logic behaves as intended before deployment.",
+         "Submit approved factors to production and make them available throughout the MethodTech ecosystem for immediate use."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-alpha-machine.jpg"
+   },
+   {
+    "id": "upload-factors",
+    "name": "Upload Factors",
+    "desc": "Upload Factors enables teams to import proprietary research and external alpha signals into MethodTech, converting them into reusable factors that can be integrated directly into Alpha Models, Portfolio Construction, and Strategy Builder workflows.",
+    "video": "https://youtu.be/RS-rj-Xn5jI",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/as406nCdv6j3S55751C5zI3Iwkg.png",
+        "title": "Upload External Alpha Signals",
+        "body": [
+         "Import proprietary factors and alpha signals directly into MethodTech using CSV or ZIP files.",
+         "Assign a name, description, and upload structured datasets using the platform template.",
+         "Bring externally developed research, vendor datasets, or internally generated signals into the same research environment used across Alpha Machine."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/vf1SbqHgnxtjQ8zn4YMDTcy9g.png",
+        "title": "Validate Data Structure",
+        "body": [
+         "Use the built-in template and example format to ensure uploaded factors follow the required structure and security mapping.",
+         "Review date, symbol, and alpha values before submission.",
+         "Standardised validation reduces data inconsistencies and ensures uploaded factors can be used reliably across downstream workflows."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/7ldFcM5E0UH8I9TYR49gPBOix7k.png",
+        "title": "Create Reusable Research Assets",
+        "body": [
+         "Save uploaded factors as reusable alpha signals within MethodTech.",
+         "Once uploaded, factors become part of the research library and can be managed alongside platform-generated signals.",
+         "Maintain a central repository of proprietary research that can be reused across multiple strategies, portfolios, and modelling workflows."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/I2YknpDqv56cjWTydYIDcoqUyqo.png",
+        "title": "Use Uploaded Factors Across Alpha Machine",
+        "body": [
+         "Combine uploaded factors with system factors, custom factors, screens, and alpha models throughout the investment process.",
+         "External signals become first-class inputs inside the platform.",
+         "Move seamlessly from factor upload to model building, portfolio construction, and strategy development without rebuilding or reformatting datasets."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-alpha-machine.jpg"
+   },
+   {
+    "id": "alpha-model",
+    "name": "Alpha Model",
+    "desc": "Alpha Model transforms research signals into predictive investment models by combining custom, uploaded, and system factors within a configurable estimation framework, helping teams identify, evaluate, and deploy alpha signals across the investment process.",
+    "video": "https://youtu.be/RS-rj-Xn5jI",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/n733Z8vFSxD90BT0hgwFs67Lu8.png",
+        "title": "Select Input Factors",
+        "body": [
+         "Choose the signals that will drive the alpha model.",
+         "Select multiple system factors, custom factors, uploaded factors, or screens created within Alpha Machine to combine different sources of predictive information.",
+         "Combine valuation, quality, momentum, technical, or proprietary signals into a single modelling framework to estimate their contribution to future returns."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/KSLAKoo5tnQJD5Gsr0nB8EPwJg.png",
+        "title": "Add Control Factors",
+        "body": [
+         "Control for known effects to isolate the true predictive power of selected factors.",
+         "Add market, style, sector, or other explanatory variables to improve model robustness and reduce unintended biases.",
+         "Separate genuine alpha from common risk exposures by accounting for factors that may influence returns but are not part of the investment thesis."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/6Ms8edqwyh8mSDMqso3FaIkRSCU.png",
+        "title": "Configure Model Parameters",
+        "body": [
+         "Define how the model estimates relationships between factors and future returns.",
+         "Configure return type, regression weighting, universe selection, half-life, estimation frequency, and minimum observation requirements.",
+         "Control how much importance is given to recent observations, large-cap stocks, liquidity, and historical data to align model behaviour with the intended research objective."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/Hes3o3c2Xi3k41A23s3MjLP4K8.png",
+        "title": "Define Prediction Horizons",
+        "body": [
+         "Specify the forward return horizons the model should predict and determine how frequently estimates are refreshed.",
+         "Evaluate whether factors are more effective over short, medium, or long-term investment horizons.",
+         "Compare predictive relationships across configurable time horizons to identify where signals demonstrate the strongest forecasting power."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/OqCM2yoNm7sMxj8OiJMRuPHis.png",
+        "title": "Generate & Deploy Alpha",
+        "body": [
+         "Compute the model to estimate factor predictive power and generate a structured alpha signal.",
+         "The platform combines selected factors, applies the configured estimation framework, and produces an actionable alpha model.",
+         "Track model status, review results, and promote successful models into production for use across downstream portfolio construction and investment workflows."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-alpha-machine.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portfolio-construction",
+  "name": "Portfolio Construction",
+  "headline": "Start with what you own. Solve for what you should own.",
+  "intro": [
+   "Portfolio Construction is built for teams that already have a portfolio, model portfolio, or selected list of stocks. MethodTech unfolds the portfolio’s current risks and exposures, then helps determine the right weight for each security based on the intended objective, constraints, and risk profile.",
+   "Most investment teams know which stocks they want to own. The harder question is how much of each stock they should own.",
+   "Equal weighting ignores conviction, risk, liquidity, benchmark exposure, factor tilts, and concentration. Manual weighting often hides unintended exposures. MethodTech’s Portfolio Construction workflow solves this problem by turning a portfolio or stock list into an optimized, risk-aware allocation.",
+   "Users can upload an existing portfolio, start from a model portfolio, or work with a selected list of names. MethodTech then analyses current exposures, risk drivers, concentration, liquidity, and benchmark-relative positioning. From there, teams can define an objective and apply practical constraints to generate a cleaner target portfolio."
+  ],
+  "pages": [
+   {
+    "id": "features",
+    "name": "Features",
+    "desc": "Portfolio Construction is built for teams that already have a portfolio, model portfolio, or selected list of stocks. MethodTech unfolds the portfolio’s current risks and exposures, then helps determine the right weight for each security based on the intended objective, constraints, and risk profile.",
+    "video": "https://youtu.be/MqFDVPfZd-4",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/5xehmWqzRY2rnPciqzAHGvwiyuI.png",
+        "title": "Select or Upload Portfolios",
+        "body": [
+         "Access previously created portfolios through the Select Portfolio section or upload new portfolios directly into the platform for further analysis and optimization.",
+         "Maintain multiple portfolio iterations, track modifications, and manage portfolio versions from a centralized workspace.",
+         "Quickly retrieve existing portfolios for review, rebalancing, or strategy updates without rebuilding them from scratch."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/eBKNrY2pib7pUgfXVjHy0t7q4Y.png",
+        "title": "Portfolio Analysis",
+        "body": [
+         "Evaluate portfolios using the Portfolio Analyzer, which provides detailed insights into performance, risk, factor exposures, holdings composition, drawdowns, peer comparisons, and portfolio characteristics Understand the drivers of portfolio returns and risk through comprehensive analytics before making allocation decisions.",
+         "Compare portfolios across multiple dimensions to identify strengths, weaknesses, and opportunities for improvement."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/dBRWqtS38k7W46XMCG71ALy5P0.png",
+        "title": "Mean-Variance Optimization",
+        "body": [
+         "Enhance portfolio construction using the Mean-Variance Optimizer, which helps balance expected returns against portfolio risk while respecting investment constraints.",
+         "Adjust security weights, rebalance allocations, and optimize portfolios based on predefined objectives, risk budgets, and exposure limits.",
+         "Test updated allocations and evaluate the impact of optimization decisions before implementing changes in production portfolios."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-portfolio-construction.jpg"
+   },
+   {
+    "id": "portfolio-settings",
+    "name": "Portfolio Settings",
+    "desc": "Portfolio Settings defines how a strategy is constructed, optimized, and controlled. Configure portfolio constraints, optimization objectives, and investment universes to align portfolio outcomes with specific mandates, risk budgets, and investment goals.",
+    "video": "https://youtu.be/MqFDVPfZd-4",
+    "variants": [
+     {
+      "id": "universe",
+      "label": "Universe",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Standard Universes",
+        "body": [
+         "Access MethodTech's predefined investable universes.",
+         "Use curated market universes immediately for portfolio construction and optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Screener Universes",
+        "body": [
+         "Integrates directly with Alpha Machine screeners.",
+         "Build portfolios from custom universes generated using user-defined screening logic."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Why It Matters",
+        "body": [
+         "Control the securities eligible for portfolio construction before optimization begins.",
+         "Move seamlessly from idea generation in Alpha Machine to portfolio construction in Strategy Builder.",
+         "Ensure constraints and objectives are applied only to the intended investment universe."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "objectives",
+      "label": "Objectives",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/zXdJ9CNY0xNMeR9kN8XHeYUz8A.png",
+        "title": "Benchmark Tracking",
+        "body": [
+         "Construct portfolios that closely track a selected benchmark while still allowing active portfolio decisions within defined constraints.",
+         "Choose a benchmark, define one or more tracking objectives, and assign objective weights to balance benchmark alignment against other portfolio goals.",
+         "Track portfolios across multiple dimensions such as Total Risk, Factor Risk, and Idiosyncratic Risk.",
+         "Multiple tracking objectives can be added and weighted within the same optimization, allowing portfolios to control different sources of active risk while maintaining benchmark-aware positioning."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/DETdXWYBt9uwhVgx8SMJgxs5aI.png",
+        "title": "Risk Minimization Objective",
+        "body": [
+         "Optimize portfolios to achieve the lowest possible predicted risk while satisfying all portfolio constraints and investment objectives.",
+         "Risk minimization can be applied across different risk dimensions, allowing portfolios to target specific sources of risk reduction.",
+         "Add multiple Risk Types within the same objective and assign individual objective weights to each.",
+         "This enables the optimizer to balance different risk components simultaneously, creating portfolios that are aligned with desired risk budgets and portfolio construction goals."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/0PjkpC6mmCQEz2qGaHwm2ZgNlok.png",
+        "title": "Factor Exposure Minimization Objective",
+        "body": [
+         "Minimize exposure across standard and custom factor definitions.",
+         "Optimize against individual factors, factor groups, and proprietary signals created in Alpha Machine, allowing research-driven insights to be incorporated directly into portfolio construction.",
+         "Assign objective weights and exposure bounds across multiple factor objectives to control unwanted style, sector, and custom factor tilts while balancing portfolio construction goals.",
+         "Enable Active Mode to minimize exposures relative to a benchmark.",
+         "Selecting Active reveals a benchmark dropdown, allowing benchmark-relative factor exposure management.",
+         "Use the Stock Level toggle to apply factor minimization at the individual security level, providing more granular control over portfolio exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/MizGmTk0PFyCjO12HV2x3oEgiE.png",
+        "title": "Portfolio Risk Budget Objective",
+        "body": [
+         "Allocate risk budgets across multiple risk types.",
+         "Select one or more risk categories and assign target percentages, using Add Risk Type to build a diversified risk budget framework.",
+         "Define budgets in absolute or benchmark-relative terms.",
+         "Switching from Absolute Percentage to Relative to Benchmark reveals a Benchmark selector and changes the input field to Relative to Benchmark (%), enabling benchmark-aware risk allocation.",
+         "Optimize active risk contributions.",
+         "Enabling Active Mode reveals a benchmark dropdown, allowing portfolio risk budgets to be managed relative to a selected benchmark while balancing them against other optimization objectives through the Objective Weight setting."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/lcGqCFwR1USqD41SR6Eqyhtj3c.png",
+        "title": "Alpha Objective",
+        "body": [
+         "Optimize portfolios using MethodTech factors, proprietary research signals, and custom alpha models.",
+         "Choose from Standard Factors (MethodTech factors), User Created Alphas (created in Alpha Machine), Screener Factors (generated through the Screener/Factor module), or Alpha Models built within Alpha Machine.",
+         "Integrate Alpha Machine research directly into portfolio construction.",
+         "Research signals created through custom screeners, uploaded factors, and alpha modelling workflows can be selected as optimization objectives without requiring external implementation.",
+         "Assign objective weights across multiple alpha signals.",
+         "Add multiple factors, alphas, screeners, or alpha models and define their relative importance, allowing the optimizer to balance competing sources of expected return within a single strategy."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/PYZ9oQiezQUTwYhXXOzBjOOO4ng.png",
+        "title": "Factor Alpha Objective",
+        "body": [
+         "Optimize portfolios using MethodTech's proprietary factor alpha library.",
+         "Select from 40 pre-built MethodTech Factors available in the Factor Alpha dropdown, allowing the optimizer to target factors with the strongest expected return characteristics.",
+         "Combine multiple factor alpha signals within a single strategy.",
+         "Use Add to include multiple factor alphas and assign objective weights, enabling the optimizer to balance different return drivers based on their relative importance.",
+         "Integrate factor research directly into portfolio construction.",
+         "Factor Alpha Objectives connect the factor research layer with optimization, helping translate factor insights into investable portfolios while maintaining alignment with portfolio constraints and objectives."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/vUP2dYBt0RTRrkXy4gFgZ7egf3o.png",
+        "title": "Maximize GMV Objective",
+        "body": [
+         "Maximize Gross Market Value (GMV) for long-only portfolios.",
+         "This objective prioritizes higher capital deployment and market exposure while remaining within the portfolio's defined constraints.",
+         "Control its influence through Objective Weight.",
+         "Assign a weight to determine how strongly GMV maximization is prioritized relative to other return, risk, and optimization objectives during portfolio construction."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/u3zaJ7fe2xk6GJVc6gDKBmjm0.png",
+        "title": "Transaction Cost Minimization Objective",
+        "body": [
+         "Prioritize portfolios with lower estimated implementation costs.",
+         "This objective incorporates transaction cost considerations into the optimization process, helping identify portfolios that are more efficient to execute.",
+         "Balance execution efficiency against other portfolio goals.",
+         "Assign an Objective Weight to determine how strongly transaction cost minimization influences the optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/CnbfmX1NaYlO1Xtg8jadMJVbSqA.png",
+        "title": "Position Size Bound Minimization Objective",
+        "body": [
+         "Minimize concentration in portfolio positions by optimizing exposure across Notional, Volume, or Market Cap bounds. Select the desired sizing framework and assign an Objective Weight to determine its importance within the optimization process.",
+         "Apply bounds at multiple levels.",
+         "Define lower and upper limits for specific Categories and Buckets, and use Add Category - Bucket to create multiple rules. You can also configure stock-specific limits using Per Stock, with support for adding multiple stock-level entries.",
+         "Enable Active Mode to optimize position size bounds relative to a selected benchmark. When Active is enabled, a Benchmark dropdown becomes available, allowing the objective to evaluate exposures against the chosen benchmark portfolio."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/BASPBLpDnqWLDFnqz4ThcPP14.png",
+        "title": "Sub Portfolio Capital Minimization Objective",
+        "body": [
+         "Minimize capital concentration across sub-portfolios by defining allocation limits for specific Categories and Buckets. Set lower and upper bounds to guide the optimizer toward a more balanced distribution of capital across different segments of the portfolio.",
+         "Use Add Category - Bucket to create multiple category-bucket rules. Each entry can have its own allocation range, allowing capital minimization objectives to be applied across several groups simultaneously.",
+         "Enable Active Mode to optimize sub-portfolio capital allocation relative to a benchmark. When Active is selected, a Benchmark dropdown becomes available, allowing the objective to evaluate and minimize deviations against the chosen benchmark allocation structure."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/KFpQsah66Yt1CNCyeDHsw4D64G4.png",
+        "title": "Single Name Idiosyncratic Minimization Objective",
+        "body": [
+         "Minimize stock-specific (idiosyncratic) risk concentration by controlling how much risk individual securities contribute to the portfolio. Define a Total Risk Budget, Maximum Portfolio Idiosyncratic Contribution, and overall lower and upper bounds to guide the optimization process.",
+         "Apply limits at multiple levels using Category–Bucket rules and Per Stock overrides. Use Add Category - Bucket and Add Per Stock to create multiple entries, allowing granular control over idiosyncratic risk across portfolio segments and individual securities.",
+         "Enable Active Mode to optimize idiosyncratic risk relative to a benchmark. When Active is selected, a Benchmark dropdown becomes available, allowing the objective to minimize active idiosyncratic risk against the chosen benchmark."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "constraints",
+      "label": "Constraints",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/INWUQ7PpRmAwe60k0ovwI7RNFdg.png",
+        "title": "Maximum Capital",
+        "body": [
+         "Define the total capital available for portfolio construction and control the amount of capital deployed by the optimizer.",
+         "Configure leverage, cash requirements, and net exposure limits to support long-only, long-short, and benchmark-aware strategies."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/PgTzXR75bt7QW8DNBx5sVcCFxXs.png",
+        "title": "Maximum Number of Positions Constraint",
+        "body": [
+         "Control portfolio breadth by specifying the maximum number of securities that can be included in the portfolio. This helps maintain a focused investment universe and prevents excessive diversification beyond the desired portfolio size.",
+         "Enter a Maximum Number of Positions value to define the upper limit of holdings that the optimizer can allocate capital to. During portfolio construction, the strategy will ensure the final portfolio does not exceed the specified number of positions."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2NYKsolBLtP1teOYCx6NeGCTA.png",
+        "title": "Position Size Bounds",
+        "body": [
+         "Control position sizes using Notional, Volume, or Market Capitalisation-based limits, with configurable minimum and maximum bounds to manage concentration, liquidity, and portfolio capacity requirements.",
+         "Apply portfolio-wide defaults, category and bucket-level overrides, and stock-specific constraints, while Active mode enables position limits to be managed relative to a benchmark through configurable overweight and underweight ranges."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/iWq0nmUZRsHCfMGDiddwbNKrwsc.png",
+        "title": "Minimum Position Size Constraint",
+        "body": [
+         "Enforce minimum allocation thresholds by defining the smallest position size allowed in the portfolio. Constraints can be configured using either Notional value or Shares, depending on how position sizes are managed within the strategy.",
+         "Set a Default Minimum Position Size for the entire portfolio and create exceptions using Category–Bucket rules. Use Add Category - Bucket to apply different minimum position requirements across multiple portfolio segments.",
+         "Configure stock-specific minimum allocation requirements through Per Stock overrides. Use Add Per Stock to create multiple stock-level entries, ensuring selected securities always maintain the desired minimum position size during portfolio construction and optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/encrk9rntXGPmFGQeI5VL8AGmCU.png",
+        "title": "Portfolio Risk Budget Constraint",
+        "body": [
+         "Control 'Risk Types' portfolio risk by defining explicit risk budgets within the optimization process.",
+         "Set risk limits as absolute percentages to ensure portfolio risk remains aligned with investment mandates and target risk levels.",
+         "Use Active Mode to manage risk relative to a benchmark.",
+         "Selecting Relative to Benchmark enables benchmark selection and allows risk budgets to be defined as active risk limits, helping control portfolio deviations while maintaining benchmark-aware positioning."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/oCPfU0RsTYFIGXomlz1JxxdIrM.png",
+        "title": "Beta Exposure Constraint",
+        "body": [
+         "Set maximum portfolio beta limits to control sensitivity to broader market movements and manage overall systematic risk exposure.",
+         "This helps ensure portfolios remain aligned with targeted market exposure and investment mandates.",
+         "Enable Active Mode to manage beta relative to a benchmark rather than on an absolute basis.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active beta and limit unintended market exposure relative to the chosen benchmark."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8NVTCnpBT0inEk3kGtuTvhzBVQ.png",
+        "title": "Factor Exposure Constraint",
+        "body": [
+         "Control exposure using individual Factors, Factor Groups, Screener Factors, or User Created Factors.",
+         "Available selections update dynamically based on the chosen category, including custom screeners and factors created in Alpha Machine.",
+         "Define upper and lower exposure bounds for multiple factors and combine them within a single constraint table, allowing style, sector, screener, and custom factor exposures to be managed from one framework.",
+         "Enable Active Mode to manage factor exposures relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active factor bets and benchmark-relative exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/9neKbJeQttuTv2ul1fy49qQcQ.png",
+        "title": "Sub-Portfolio Capital Constraint (Long-Only Portfolios)",
+        "body": [
+         "Allocate capital across specific Categories and Buckets, such as Market Cap, Sector, Industry, or other portfolio classifications.",
+         "Define lower and upper allocation bounds to control how capital is distributed across different segments of the portfolio.",
+         "Add multiple Category–Bucket combinations within a single constraint, allowing portfolios to enforce allocation targets across several dimensions simultaneously while maintaining diversification and portfolio construction objectives.",
+         "Enable Active Mode to manage allocations relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing category and bucket allocations to be controlled based on active weights versus the chosen benchmark."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8DS06YyEcgYUwBAGTUSwCXr1mfk.png",
+        "title": "Single Name Idiosyncratic Contribution",
+        "body": [
+         "Control the amount of stock-specific risk contributed by individual securities within the portfolio.",
+         "Define portfolio-level idiosyncratic risk budgets, maximum contribution limits, and lower/upper exposure bounds to prevent excessive dependence on individual holdings.",
+         "Apply constraints at both the Category–Bucket and individual stock level.",
+         "Users can add multiple Category–Bucket combinations, with each entry added to a centralized constraint table. Multiple stock-specific overrides can also be created to enforce tighter limits on selected securities.",
+         "Enable Active Mode to manage idiosyncratic risk relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to constrain active stock-specific risk and benchmark-relative idiosyncratic exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/SVunSzE5ZbliaW2BiE8L3Im43w.png",
+        "title": "Portfolio Turnover Constraint",
+        "body": [
+         "Control how much the portfolio is allowed to change during rebalances by defining Daily, Monthly, and Yearly turnover limits.",
+         "This helps manage trading activity, implementation costs, and portfolio stability across different investment horizons.",
+         "Apply turnover budgets that align with the strategy's investment style and holding period.",
+         "Lower turnover limits can support longer-term investment approaches, while higher limits provide flexibility for more active strategies that require frequent portfolio adjustments."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2w5qXjxlDPxtXWfIPmbdkXBlkA.png",
+        "title": "Category Selection Constraint",
+        "body": [
+         "Control category representation within the portfolio by selecting a specific Category and defining the maximum number of securities that can be allocated to it. This helps prevent over-concentration in a single category and supports better diversification.",
+         "For each selected category, configure separate limits for Overall, Long, and Short positions. This allows the portfolio to maintain different exposure thresholds across long-short strategies while ensuring category-level allocation remains within the desired range."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-portfolio-construction.jpg"
+   }
+  ]
+ },
+ {
+  "id": "strategy-builder",
+  "name": "Strategy Builder",
+  "headline": "Design, constrain, and test repeatable investment strategies.",
+  "intro": [
+   "Strategy Builder helps teams turn investment rules into systematic strategies. Define a universe, choose signals, set objectives, apply constraints, test one-day outputs, run backtests, and validate whether the strategy behaves as intended across time.",
+   "Strategy Builder is where investment logic becomes a repeatable portfolio process.",
+   "Teams can build strategies from scratch using MethodTech signals, risk model factors, or user-created alphas. They can also refine fundamental ideas with systematic overlays, using constraints to control unintended exposure and objectives to align the portfolio with the desired outcome.",
+   "The workflow supports both quick inspection and deeper validation. One-day results allow teams to check whether the portfolio generated by the rules looks sensible on a specific date. Full backtests then show how those same rules would have behaved across different periods, rebalance cycles, and market environments."
+  ],
+  "pages": [
+   {
+    "id": "features",
+    "name": "Features",
+    "desc": "Strategy Builder helps teams turn investment rules into systematic strategies. Define a universe, choose signals, set objectives, apply constraints, test one-day outputs, run backtests, and validate whether the strategy behaves as intended across time.",
+    "video": "https://youtu.be/rya7jBij1bA",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/9OyE5g43S3M2HBqWyg6mcQ7qJZM.png",
+        "title": "Create Systematic Portfolios",
+        "body": [
+         "Build portfolios from first principles using configurable constraints, objectives, risk budgets, factor exposures, turnover limits, and benchmark-aware optimization rules.",
+         "Combine proprietary alphas, uploaded factors, risk-model signals, and portfolio construction objectives to create investment strategies aligned with specific mandates and investment views."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/JENduv6XmW0zPTS1G4yw6BfopJY.png",
+        "title": "Analyse Portfolios",
+        "body": [
+         "Generate 1-Day Results to inspect portfolio holdings, exposures, risk characteristics, turnover, and benchmark-relative positioning before committing to a full backtest.",
+         "Evaluate portfolio behaviour across multiple dates to validate whether the constructed portfolio accurately reflects the intended investment thesis and portfolio construction rules."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/RQhnGSdTvvA5UUYY9FPsnkY41kY.png",
+        "title": "Backtest & Validate Strategies",
+        "body": [
+         "Run in-sample backtests across configurable date ranges and rebalance frequencies to evaluate historical strategy performance under realistic portfolio construction rules.",
+         "Analyse detailed performance, attribution, risk, and portfolio analytics while leveraging Alpha Machine screeners and factors throughout the research and validation process."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/v8yWlQfRJw3hCuNB6HqGswIC1dQ.png",
+        "title": "Deploy To Production",
+        "body": [
+         "Move validated strategies from research into production once portfolio characteristics, exposures, turnover, and attribution results meet investment objectives.",
+         "Maintain a consistent workflow from portfolio design and testing through to implementation without rebuilding strategies across separate systems."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/38ybvHht3h40Mmv0RPnsbdvzHA.png",
+        "title": "Accelerate Research With Sample Strategies",
+        "body": [
+         "Start from a library of pre-populated portfolio construction templates, constraints, and objectives to reduce setup time and standardise research workflows.",
+         "Use sample strategies as starting points for fundamental enhancements, quantitative models, benchmark-aware portfolios, and custom investment mandates."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-strategy-builder.jpg"
+   },
+   {
+    "id": "portfolio-settings",
+    "name": "Portfolio Settings",
+    "desc": "Portfolio Settings defines how a strategy is constructed, optimized, and controlled. Configure portfolio constraints, optimization objectives, and investment universes to align portfolio outcomes with specific mandates, risk budgets, and investment goals.",
+    "video": "https://youtu.be/rya7jBij1bA",
+    "variants": [
+     {
+      "id": "universe",
+      "label": "Universe",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Standard Universes",
+        "body": [
+         "Access MethodTech's predefined investable universes.",
+         "Use curated market universes immediately for portfolio construction and optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Screener Universes",
+        "body": [
+         "Integrates directly with Alpha Machine screeners.",
+         "Build portfolios from custom universes generated using user-defined screening logic."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rBqJPZMtk727UZ0H8fR3JiMRUw.png",
+        "title": "Why It Matters",
+        "body": [
+         "Control the securities eligible for portfolio construction before optimization begins.",
+         "Move seamlessly from idea generation in Alpha Machine to portfolio construction in Strategy Builder.",
+         "Ensure constraints and objectives are applied only to the intended investment universe."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "objectives",
+      "label": "Objectives",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/zXdJ9CNY0xNMeR9kN8XHeYUz8A.png",
+        "title": "Benchmark Tracking",
+        "body": [
+         "Construct portfolios that closely track a selected benchmark while still allowing active portfolio decisions within defined constraints.",
+         "Choose a benchmark, define one or more tracking objectives, and assign objective weights to balance benchmark alignment against other portfolio goals.",
+         "Track portfolios across multiple dimensions such as Total Risk, Factor Risk, and Idiosyncratic Risk.",
+         "Multiple tracking objectives can be added and weighted within the same optimization, allowing portfolios to control different sources of active risk while maintaining benchmark-aware positioning."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/DETdXWYBt9uwhVgx8SMJgxs5aI.png",
+        "title": "Risk Minimization Objective",
+        "body": [
+         "Optimize portfolios to achieve the lowest possible predicted risk while satisfying all portfolio constraints and investment objectives.",
+         "Risk minimization can be applied across different risk dimensions, allowing portfolios to target specific sources of risk reduction.",
+         "Add multiple Risk Types within the same objective and assign individual objective weights to each.",
+         "This enables the optimizer to balance different risk components simultaneously, creating portfolios that are aligned with desired risk budgets and portfolio construction goals."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/0PjkpC6mmCQEz2qGaHwm2ZgNlok.png",
+        "title": "Factor Exposure Minimization Objective",
+        "body": [
+         "Minimize exposure across standard and custom factor definitions.",
+         "Optimize against individual factors, factor groups, and proprietary signals created in Alpha Machine, allowing research-driven insights to be incorporated directly into portfolio construction.",
+         "Assign objective weights and exposure bounds across multiple factor objectives to control unwanted style, sector, and custom factor tilts while balancing portfolio construction goals.",
+         "Enable Active Mode to minimize exposures relative to a benchmark.",
+         "Selecting Active reveals a benchmark dropdown, allowing benchmark-relative factor exposure management.",
+         "Use the Stock Level toggle to apply factor minimization at the individual security level, providing more granular control over portfolio exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/MizGmTk0PFyCjO12HV2x3oEgiE.png",
+        "title": "Portfolio Risk Budget Objective",
+        "body": [
+         "Allocate risk budgets across multiple risk types.",
+         "Select one or more risk categories and assign target percentages, using Add Risk Type to build a diversified risk budget framework.",
+         "Define budgets in absolute or benchmark-relative terms.",
+         "Switching from Absolute Percentage to Relative to Benchmark reveals a Benchmark selector and changes the input field to Relative to Benchmark (%), enabling benchmark-aware risk allocation.",
+         "Optimize active risk contributions.",
+         "Enabling Active Mode reveals a benchmark dropdown, allowing portfolio risk budgets to be managed relative to a selected benchmark while balancing them against other optimization objectives through the Objective Weight setting."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/lcGqCFwR1USqD41SR6Eqyhtj3c.png",
+        "title": "Alpha Objective",
+        "body": [
+         "Optimize portfolios using MethodTech factors, proprietary research signals, and custom alpha models.",
+         "Choose from Standard Factors (MethodTech factors), User Created Alphas (created in Alpha Machine), Screener Factors (generated through the Screener/Factor module), or Alpha Models built within Alpha Machine.",
+         "Integrate Alpha Machine research directly into portfolio construction.",
+         "Research signals created through custom screeners, uploaded factors, and alpha modelling workflows can be selected as optimization objectives without requiring external implementation.",
+         "Assign objective weights across multiple alpha signals.",
+         "Add multiple factors, alphas, screeners, or alpha models and define their relative importance, allowing the optimizer to balance competing sources of expected return within a single strategy."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/PYZ9oQiezQUTwYhXXOzBjOOO4ng.png",
+        "title": "Factor Alpha Objective",
+        "body": [
+         "Optimize portfolios using MethodTech's proprietary factor alpha library.",
+         "Select from 40 pre-built MethodTech Factors available in the Factor Alpha dropdown, allowing the optimizer to target factors with the strongest expected return characteristics.",
+         "Combine multiple factor alpha signals within a single strategy.",
+         "Use Add to include multiple factor alphas and assign objective weights, enabling the optimizer to balance different return drivers based on their relative importance.",
+         "Integrate factor research directly into portfolio construction.",
+         "Factor Alpha Objectives connect the factor research layer with optimization, helping translate factor insights into investable portfolios while maintaining alignment with portfolio constraints and objectives."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/vUP2dYBt0RTRrkXy4gFgZ7egf3o.png",
+        "title": "Maximize GMV Objective",
+        "body": [
+         "Maximize Gross Market Value (GMV) for long-only portfolios.",
+         "This objective prioritizes higher capital deployment and market exposure while remaining within the portfolio's defined constraints.",
+         "Control its influence through Objective Weight.",
+         "Assign a weight to determine how strongly GMV maximization is prioritized relative to other return, risk, and optimization objectives during portfolio construction."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/u3zaJ7fe2xk6GJVc6gDKBmjm0.png",
+        "title": "Transaction Cost Minimization Objective",
+        "body": [
+         "Prioritize portfolios with lower estimated implementation costs.",
+         "This objective incorporates transaction cost considerations into the optimization process, helping identify portfolios that are more efficient to execute.",
+         "Balance execution efficiency against other portfolio goals.",
+         "Assign an Objective Weight to determine how strongly transaction cost minimization influences the optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/CnbfmX1NaYlO1Xtg8jadMJVbSqA.png",
+        "title": "Position Size Bound Minimization Objective",
+        "body": [
+         "Minimize concentration in portfolio positions by optimizing exposure across Notional, Volume, or Market Cap bounds. Select the desired sizing framework and assign an Objective Weight to determine its importance within the optimization process.",
+         "Apply bounds at multiple levels.",
+         "Define lower and upper limits for specific Categories and Buckets, and use Add Category - Bucket to create multiple rules. You can also configure stock-specific limits using Per Stock, with support for adding multiple stock-level entries.",
+         "Enable Active Mode to optimize position size bounds relative to a selected benchmark. When Active is enabled, a Benchmark dropdown becomes available, allowing the objective to evaluate exposures against the chosen benchmark portfolio."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/BASPBLpDnqWLDFnqz4ThcPP14.png",
+        "title": "Sub Portfolio Capital Minimization Objective",
+        "body": [
+         "Minimize capital concentration across sub-portfolios by defining allocation limits for specific Categories and Buckets. Set lower and upper bounds to guide the optimizer toward a more balanced distribution of capital across different segments of the portfolio.",
+         "Use Add Category - Bucket to create multiple category-bucket rules. Each entry can have its own allocation range, allowing capital minimization objectives to be applied across several groups simultaneously.",
+         "Enable Active Mode to optimize sub-portfolio capital allocation relative to a benchmark. When Active is selected, a Benchmark dropdown becomes available, allowing the objective to evaluate and minimize deviations against the chosen benchmark allocation structure."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/KFpQsah66Yt1CNCyeDHsw4D64G4.png",
+        "title": "Single Name Idiosyncratic Minimization Objective",
+        "body": [
+         "Minimize stock-specific (idiosyncratic) risk concentration by controlling how much risk individual securities contribute to the portfolio. Define a Total Risk Budget, Maximum Portfolio Idiosyncratic Contribution, and overall lower and upper bounds to guide the optimization process.",
+         "Apply limits at multiple levels using Category–Bucket rules and Per Stock overrides. Use Add Category - Bucket and Add Per Stock to create multiple entries, allowing granular control over idiosyncratic risk across portfolio segments and individual securities.",
+         "Enable Active Mode to optimize idiosyncratic risk relative to a benchmark. When Active is selected, a Benchmark dropdown becomes available, allowing the objective to minimize active idiosyncratic risk against the chosen benchmark."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "constraints",
+      "label": "Constraints",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/INWUQ7PpRmAwe60k0ovwI7RNFdg.png",
+        "title": "Maximum Capital",
+        "body": [
+         "Define the total capital available for portfolio construction and control the amount of capital deployed by the optimizer.",
+         "Configure leverage, cash requirements, and net exposure limits to support long-only, long-short, and benchmark-aware strategies."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/PgTzXR75bt7QW8DNBx5sVcCFxXs.png",
+        "title": "Maximum Number of Positions Constraint",
+        "body": [
+         "Control portfolio breadth by specifying the maximum number of securities that can be included in the portfolio. This helps maintain a focused investment universe and prevents excessive diversification beyond the desired portfolio size.",
+         "Enter a Maximum Number of Positions value to define the upper limit of holdings that the optimizer can allocate capital to. During portfolio construction, the strategy will ensure the final portfolio does not exceed the specified number of positions."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2NYKsolBLtP1teOYCx6NeGCTA.png",
+        "title": "Position Size Bounds",
+        "body": [
+         "Control position sizes using Notional, Volume, or Market Capitalisation-based limits, with configurable minimum and maximum bounds to manage concentration, liquidity, and portfolio capacity requirements.",
+         "Apply portfolio-wide defaults, category and bucket-level overrides, and stock-specific constraints, while Active mode enables position limits to be managed relative to a benchmark through configurable overweight and underweight ranges."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/iWq0nmUZRsHCfMGDiddwbNKrwsc.png",
+        "title": "Minimum Position Size Constraint",
+        "body": [
+         "Enforce minimum allocation thresholds by defining the smallest position size allowed in the portfolio. Constraints can be configured using either Notional value or Shares, depending on how position sizes are managed within the strategy.",
+         "Set a Default Minimum Position Size for the entire portfolio and create exceptions using Category–Bucket rules. Use Add Category - Bucket to apply different minimum position requirements across multiple portfolio segments.",
+         "Configure stock-specific minimum allocation requirements through Per Stock overrides. Use Add Per Stock to create multiple stock-level entries, ensuring selected securities always maintain the desired minimum position size during portfolio construction and optimization."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/encrk9rntXGPmFGQeI5VL8AGmCU.png",
+        "title": "Portfolio Risk Budget Constraint",
+        "body": [
+         "Control 'Risk Types' portfolio risk by defining explicit risk budgets within the optimization process.",
+         "Set risk limits as absolute percentages to ensure portfolio risk remains aligned with investment mandates and target risk levels.",
+         "Use Active Mode to manage risk relative to a benchmark.",
+         "Selecting Relative to Benchmark enables benchmark selection and allows risk budgets to be defined as active risk limits, helping control portfolio deviations while maintaining benchmark-aware positioning."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/oCPfU0RsTYFIGXomlz1JxxdIrM.png",
+        "title": "Beta Exposure Constraint",
+        "body": [
+         "Set maximum portfolio beta limits to control sensitivity to broader market movements and manage overall systematic risk exposure.",
+         "This helps ensure portfolios remain aligned with targeted market exposure and investment mandates.",
+         "Enable Active Mode to manage beta relative to a benchmark rather than on an absolute basis.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active beta and limit unintended market exposure relative to the chosen benchmark."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8NVTCnpBT0inEk3kGtuTvhzBVQ.png",
+        "title": "Factor Exposure Constraint",
+        "body": [
+         "Control exposure using individual Factors, Factor Groups, Screener Factors, or User Created Factors.",
+         "Available selections update dynamically based on the chosen category, including custom screeners and factors created in Alpha Machine.",
+         "Define upper and lower exposure bounds for multiple factors and combine them within a single constraint table, allowing style, sector, screener, and custom factor exposures to be managed from one framework.",
+         "Enable Active Mode to manage factor exposures relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to control active factor bets and benchmark-relative exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/9neKbJeQttuTv2ul1fy49qQcQ.png",
+        "title": "Sub-Portfolio Capital Constraint (Long-Only Portfolios)",
+        "body": [
+         "Allocate capital across specific Categories and Buckets, such as Market Cap, Sector, Industry, or other portfolio classifications.",
+         "Define lower and upper allocation bounds to control how capital is distributed across different segments of the portfolio.",
+         "Add multiple Category–Bucket combinations within a single constraint, allowing portfolios to enforce allocation targets across several dimensions simultaneously while maintaining diversification and portfolio construction objectives.",
+         "Enable Active Mode to manage allocations relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing category and bucket allocations to be controlled based on active weights versus the chosen benchmark."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/8DS06YyEcgYUwBAGTUSwCXr1mfk.png",
+        "title": "Single Name Idiosyncratic Contribution",
+        "body": [
+         "Control the amount of stock-specific risk contributed by individual securities within the portfolio.",
+         "Define portfolio-level idiosyncratic risk budgets, maximum contribution limits, and lower/upper exposure bounds to prevent excessive dependence on individual holdings.",
+         "Apply constraints at both the Category–Bucket and individual stock level.",
+         "Users can add multiple Category–Bucket combinations, with each entry added to a centralized constraint table. Multiple stock-specific overrides can also be created to enforce tighter limits on selected securities.",
+         "Enable Active Mode to manage idiosyncratic risk relative to a benchmark.",
+         "When Active Mode is selected, a benchmark selector becomes available, allowing portfolios to constrain active stock-specific risk and benchmark-relative idiosyncratic exposures."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/SVunSzE5ZbliaW2BiE8L3Im43w.png",
+        "title": "Portfolio Turnover Constraint",
+        "body": [
+         "Control how much the portfolio is allowed to change during rebalances by defining Daily, Monthly, and Yearly turnover limits.",
+         "This helps manage trading activity, implementation costs, and portfolio stability across different investment horizons.",
+         "Apply turnover budgets that align with the strategy's investment style and holding period.",
+         "Lower turnover limits can support longer-term investment approaches, while higher limits provide flexibility for more active strategies that require frequent portfolio adjustments."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2w5qXjxlDPxtXWfIPmbdkXBlkA.png",
+        "title": "Category Selection Constraint",
+        "body": [
+         "Control category representation within the portfolio by selecting a specific Category and defining the maximum number of securities that can be allocated to it. This helps prevent over-concentration in a single category and supports better diversification.",
+         "For each selected category, configure separate limits for Overall, Long, and Short positions. This allows the portfolio to maintain different exposure thresholds across long-short strategies while ensuring category-level allocation remains within the desired range."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-strategy-builder.jpg"
+   },
+   {
+    "id": "production-workflow",
+    "name": "Production Workflow",
+    "desc": "Once a strategy has been validated through analytics and backtesting, it can be promoted to Production. Production Workflow provides tools for monitoring live strategies, managing capital, reviewing analytics, maintaining audit records, and controlling rebalance execution through a centralized production management interface.",
+    "video": "https://youtu.be/rya7jBij1bA",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Production Workflow tab",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Manual Trigger",
+        "body": [
+         "Execute the production strategy on demand outside the scheduled rebalance cycle. This allows portfolio managers to generate updated portfolio outputs immediately when market conditions, capital allocations, or investment decisions require a fresh run."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Modify",
+        "body": [
+         "Update production settings without rebuilding the strategy from scratch. Managers can adjust production configurations, portfolio parameters, or operational settings while maintaining the existing production workflow."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Audit Trail",
+        "body": [
+         "Review a complete history of production activity and changes. Audit logs provide visibility into strategy executions, configuration updates, user actions, and operational events to support governance and compliance requirements."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "View Analytics",
+        "body": [
+         "Access portfolio analytics for the live production strategy. Review portfolio characteristics, exposures, risk metrics, and performance insights to monitor how the strategy behaves after deployment."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Inject Capital",
+        "body": [
+         "Update the production portfolio with additional capital allocations. This enables managers to scale portfolio size while maintaining the existing strategy framework and portfolio construction rules."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Upload EOD Portfolio",
+        "body": [
+         "Upload end-of-day portfolio holdings to synchronize production portfolios with actual positions. This ensures portfolio analytics, rebalancing decisions, and production workflows operate using the latest holdings data."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rmlV8YMMpEjr2h0V8u3kXlYd58M.png",
+        "title": "Disable Production",
+        "body": [
+         "Deactivate an active production strategy and move it out of the live production workflow. Disabled strategies remain available for review and auditing while preventing further production executions."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-strategy-builder.jpg"
+   }
+  ]
+ },
+ {
+  "id": "analytics",
+  "name": "Analytics",
+  "headline": "Understand what happened, why it happened, and how you compare.",
+  "intro": [
+   "Analytics is MethodTech’s explainability layer. It brings together returns, risk, attribution, holdings, exposures, drawdowns, event sensitivity, and peer intelligence so teams can understand portfolio behaviour from every angle.",
+   "Performance is never just one number.",
+   "MethodTech Analytics helps teams understand what drove returns, risk, and outcomes across portfolios, benchmarks, and peers. Separate the impact of stock selection, factor exposure, sector allocation, market beta, and benchmark drift through a single analytical framework.",
+   "Analyse performance, risk, exposures, attribution, drawdowns, event behaviour, and peer-relative results in Main, Benchmark, or Active mode."
+  ],
+  "pages": [
+   {
+    "id": "overview",
+    "name": "Analytics Workspace",
+    "desc": "Analytics is MethodTech’s explainability layer. It brings together returns, risk, attribution, holdings, exposures, drawdowns, event sensitivity, and peer intelligence so teams can understand portfolio behaviour from every angle.",
+    "video": "https://youtu.be/DuUwZh70UCU",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/EKdjFUQc2D3bkeSg1GTJ331n128.png",
+        "title": "Performance Summary",
+        "body": [
+         "Break portfolio results into Main, Benchmark, and Active views to separate total performance from active investment decisions.",
+         "Analyse returns, risk, concentration, and valuation metrics to understand portfolio quality and investment outcomes.",
+         "Track performance, volatility, and valuation trends over time to identify changes in portfolio behaviour and risk."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/or5ZLkaNR4jN1X6yI9YPTOOmD4.png",
+        "title": "Holdings & Factor Summary",
+        "body": [
+         "Analyse portfolio holdings across Main, Benchmark, and Active views to understand positioning, benchmark deviations, and active investment decisions.",
+         "Select up to five holdings or factors directly from interactive tables and update connected charts to compare performance and exposure trends over time.",
+         "Track sector, style, industry, and factor exposures through linked tables and visualisations that reveal concentration risks and evolving portfolio tilts."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2zsc08JobhnF73BSsljSvDnpSIM.png",
+        "title": "Period Analysis",
+        "body": [
+         "Switch between annual, rolling, and custom time periods to evaluate portfolio behaviour across different investment horizons.",
+         "Analyse returns, risk metrics, and performance statistics across configurable intervals to identify changing portfolio characteristics over time.",
+         "Track return decomposition trends across custom time periods to understand how performance drivers evolve through different market environments."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/S8ucNW4UlGoDwBMpJJetTHubVnM.png",
+        "title": "Brinson Decomposition Summary",
+        "body": [
+         "Break portfolio returns into Allocation, Selection, and Interaction effects to understand the sources of performance.",
+         "Track attribution trends across configurable intervals and custom date ranges to identify changing performance drivers over time."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/g65rqUMWdmIdiFNI44SU6fIqd0.png",
+        "title": "Slicing & Dicing",
+        "body": [
+         "Break portfolio returns, risk, valuation, and attribution across dimensions such as Market Cap, Liquidity, Sector, Industry, and Risk Buckets.",
+         "Switch between analytical dimensions to identify which segments are driving portfolio performance, volatility, and valuation changes.",
+         "Compare bucket-level trends through connected tables and charts across configurable intervals and custom date ranges."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/g65rqUMWdmIdiFNI44SU6fIqd0.png",
+        "title": "Drawdowns",
+        "body": [
+         "Identify major drawdown periods and analyse their depth, duration, and recovery through interactive drawdown summaries and heatmaps.",
+         "Select specific drawdowns to uncover the holdings, factors, and exposures that contributed to losses and subsequent recovery.",
+         "Decompose drawdowns across market cap, sector, industry, risk model, and other analytical buckets to understand the sources of portfolio losses."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/VeJ50drocJ48ZI0xz8Ubkvss58k.png",
+        "title": "Event Sensitivity",
+        "body": [
+         "Select market, policy, and macro events from a curated event library to analyse expected portfolio behaviour across different market environments.",
+         "Compare portfolio returns against benchmarks and indices during selected event windows to evaluate relative performance and resilience.",
+         "Identify the top contributors, detractors, factors, and exposures that amplified or cushioned performance through connected attribution tables and visualizations."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/2CtqBOVQVcC8p4fVefTxk9mTU.png",
+        "title": "Peer Comparison",
+        "body": [
+         "Compare portfolio performance, risk, and valuation metrics against peer funds to understand relative positioning and outcomes.",
+         "Switch between Main and Active views to evaluate total portfolio behaviour versus pure active management decisions.",
+         "Analyse peer-relative trends through connected tables and charts to identify strengths, weaknesses, and areas of differentiation."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-analytics.jpg"
+   }
+  ]
+ },
+ {
+  "id": "wealth-management",
+  "name": "Wealth Management",
+  "headline": "Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform",
+  "intro": [
+   "MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making."
+  ],
+  "pages": [
+   {
+    "id": "scheme-analytics",
+    "name": "Scheme Analytics",
+    "desc": "The Scheme Analytics workflow enables investment teams to evaluate the mutual fund universe using institutional-grade analytics, decomposition frameworks, and benchmark-relative diagnostics. Rather than relying only on trailing returns or category rankings, the screening environment combines return analysis, risk decomposition, performance ratios, and factor exposure analytics into a unified comparative framework.",
+    "video": "https://youtu.be/MlPKct2tlc8",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/fL05er1ROaJoa7LQnag88zbbdg.png",
+        "title": "Six-Dimension Fund Comparison",
+        "body": [
+         "Move across Overview (benchmark, AUM, expense ratio, turnover, fund manager, inception date), Returns (1M/3M/YTD/1Y/3Y/5Y/SI returns, rolling returns, quartile rank, benchmark-relative and category-consistency metrics), and Performance Ratios (Sharpe, Sortino, Treynor, and rolling hit-rate across 1Y/3Y/5Y/SI horizons).",
+         "Go deeper with Risk Decomposition (beta, total predicted risk, and market / style / industry / idiosyncratic risk contribution), Return Decomposition (market, style, industry, and dividend attribution), and Factor Exposures across 11 institutional-style factors — growth, momentum, value, quality, size, liquidity, and more."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/0UDDiE2xEgJ1p0dGPrOyJO6mt2o.png",
+        "title": "From Research Straight into Construction",
+        "body": [
+         "Every scheme row carries a one-click \"+ Add to Basket\" button, and a running Basket Builder toggle shows how many funds you've shortlisted at any point.",
+         "Move from screening to portfolio construction without losing context, selected funds, filters, and screens carry through into Basket Builder."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/fL05er1ROaJoa7LQnag88zbbdg.png",
+        "title": "Main & Active Views",
+        "body": [
+         "Every tab except Overview has two views - Main shows the main portfolio’s performance and metrics.",
+         "Active shows the active performance and metrics of the selected schemes relative to the benchmark, helping users assess their performance against the official benchmark of the Mutual Fund Scheme."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/Je1cuSbhtoZ8RwnNWc1fPDlcsVw.png",
+        "title": "Filter, Search & Save Your Own Screens",
+        "body": [
+         "Narrow the universe instantly with AMC/fund-name search, category filters, and a fund-house dropdown — then open the Custom Fund Screener to build a named, saved view.",
+         "Pick exactly the columns you need from any tab, save the screen, and it becomes reusable from the Custom Fund Screens dropdown — turning ad hoc research into a repeatable workflow your whole team can use."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-wealth-management.jpg"
+   },
+   {
+    "id": "basket-builder",
+    "name": "Basket Builder",
+    "desc": "The Basket Builder enables users to construct, analyse, and evaluate weighted mutual fund portfolios using portfolio-level analytics and comparative diagnostics. The workflow allows users to combine multiple mutual funds into a single basket, assign allocation weights, configure benchmark context, and analyse how the blended portfolio behaves across returns, holdings correlation, risk decomposition, factor exposures, and holdings structure.",
+    "video": "https://youtu.be/MlPKct2tlc8",
+    "variants": [
+     {
+      "id": "static",
+      "label": "Static allocation",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/YIzFexsTMYTYbQvhL2f6mdT67NY.png",
+        "title": "Settings",
+        "body": [
+         "Set up the basket's identity under Settings — Fund Name, Scheme Name, Iteration Name, Benchmark, Plan Type, and Option Type (Direct/Regular, Growth/Dividend) — then add funds under Funds, where each scheme appears as its own card with an editable allocation weight."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/jLocChicHOSoPNRwQtcxGmK70ok.png",
+        "title": "Fund Cards",
+        "body": [
+         "Narrow the universe instantly with AMC/fund-name search, category filters, and a fund-house dropdown — then open the Custom Fund Screener to build a named, saved view.",
+         "Rebalance freely by adjusting individual weights, but portfolio analytics only run once the Total Weight across all selected funds reaches 100% — ensuring every basket you analyse is a complete, deployable allocation."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "optimized",
+      "label": "Optimized allocation",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/G7BMAtDWgy3IKkqtwKnEms7bzhs.png",
+        "title": "Universe",
+        "body": [
+         "Define your Universe first — pick funds individually or by category (Standard), or hand off directly from a saved MF Screener result so only pre-vetted funds are eligible."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/INWUQ7PpRmAwe60k0ovwI7RNFdg.png",
+        "title": "Constraints & Objectives",
+        "body": [
+         "Set the boundaries with Constraints (max capital, position limits, position size bounds, portfolio risk budget, beta and factor exposure limits, and more) and tell the engine what to optimize for with Objectives — benchmark tracking, risk minimisation, alpha maximisation, factor exposure targets, and others — then let the optimization engine determine the allocation."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/G7BMAtDWgy3IKkqtwKnEms7bzhs.png",
+        "title": "Compute & Run",
+        "body": [
+         "Run Compute One Day for a fast single-date snapshot, or Run Analytics across a full date range to see how the optimized basket would have behaved historically."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "workspace",
+      "label": "Analytics Workspace",
+      "intro": [
+       "Run Compute One Day or Run Analytics on any basket, and the Analytics Workspace opens on six connected tabs — every one comparing your basket's Active, Benchmark, and Main behaviour side by side."
+      ],
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/G7BMAtDWgy3IKkqtwKnEms7bzhs.png",
+        "title": "Overview",
+        "body": [
+         "Get an instant read on performance with six headline KPI cards, each shown alongside the matching benchmark figure.",
+         "A line chart plots the blended portfolio against the selected benchmark and individual constituent funds, with KPI/view selectors and one-click download."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/NvzJyPMH51hHn1JLT5eDOjRV2c4.png",
+        "title": "Holdings",
+        "body": [
+         "Portfolio Holdings breaks down every fund by scheme, holding value in INR crores, and portfolio weight.",
+         "Pairwise Holdings Correlation shows how similarly each pair of funds behaves — the fastest way to spot real diversification versus hidden overlap."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/oqaD4jzEq4kH0z0vEZjdl788.png",
+        "title": "Risk Decomposition",
+        "body": [
+         "Compare Active, Benchmark, and Main risk values in one unified table to evaluate portfolio-level risk behaviour, benchmark-relative positioning, and concentration.",
+         "Understand exactly how risk is generated across your blended allocation — before it becomes a surprise in a client review."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/Io9sAkcnukiKHbSojNH129yoHs.png",
+        "title": "Factor Exposure",
+        "body": [
+         "Factor Exposure helps analyze the portfolio’s exposure to key market, style, and industry factors, helping users understand its underlying investment themes.",
+         "Spot portfolio tilts, concentration risk, and exposure imbalances that wouldn't be visible fund by fund.",
+         "Analyze key factor exposures, with KPIs that let you compare the Active, Main, and Benchmark portfolios."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/takzPx8VQTJfgU1JjBNzU3YYAU.png",
+        "title": "Slicing N Dicing",
+        "body": [
+         "Slicing & Dicing breaks down portfolio exposure across dimensions like Market Cap, Sector, Industry, Liquidity, Risk, and Financial Type with KPIs for capital deployed and risk contributions across Active, Benchmark, and Main portfolios.",
+         "For example, slicing by Market Cap and measuring Capital Deployed instantly shows Large Cap, Mid Cap, and Small Cap exposure across Active, Benchmark, and Main."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/conypHx4i6sD1FpcIeFcRKctkGk.png",
+        "title": "Underlying Holdings",
+        "body": [
+         "Underlying Holdings look through your funds to see the underlying instruments driving the basket’s overall exposure and composition.",
+         "Compare Active, Benchmark, and Main to catch unintended exposures or concentration that fund-level analysis alone would miss."
+        ]
+       }
+      ]
+     }
+    ],
+    "thumb": "media/tour-wealth-management.jpg"
+   },
+   {
+    "id": "build-new-screen",
+    "name": "Build New Screen / Factor",
+    "desc": "Create custom stock screens and proprietary factors using MethodTech's research library, screening engine, and factor modelling framework. Define investment universes, apply screening rules, combine metrics into scoring models, and evaluate results before deployment.",
+    "video": "https://youtu.be/MlPKct2tlc8",
+    "variants": [
+     {
+      "id": "main",
+      "label": "Key features",
+      "features": [
+       {
+        "img": "https://framerusercontent.com/images/rSP28C3ekGl6ZUEDLWoSzuAmDw.png",
+        "title": "Build Your Universe",
+        "body": [
+         "Define the investment universe by selecting parent universes, sector filters, industry classifications, and portfolio weighting methodologies to ensure research is performed on the appropriate opportunity set.",
+         "Refine the investable universe using configurable filters and constraints before screening, factor construction, and alpha model development."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/HHLJRCXdJeBXfRRwSbF3tTnhaO4.png",
+        "title": "Create Screening Rules",
+        "body": [
+         "Build custom stock screens using MethodTech's library of financial metrics, technical indicators, style factors, and risk characteristics to identify securities that match specific investment criteria.",
+         "Combine multiple screening conditions using logical operators and reusable templates to create transparent, repeatable research workflows."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/0c3hpN6xMZWxtx6Nnh3OTUPTxI.png",
+        "title": "Build Factor Scores",
+        "body": [
+         "Create proprietary alpha factors by combining multiple metrics, transformations, and scoring methodologies into a single ranked investment signal.",
+         "Use custom score equations to standardise inputs, assign relative importance to factors, and construct reusable signals that can be deployed across the investment process."
+        ]
+       },
+       {
+        "img": "https://framerusercontent.com/images/rSP28C3ekGl6ZUEDLWoSzuAmDw.png",
+        "title": "Validate & Test Results",
+        "body": [
+         "Review screening results, portfolio statistics, and benchmark comparisons to understand the characteristics of the generated universe before deployment.",
+         "Analyse risk, concentration, factor exposures, and portfolio attributes through connected summaries and validation tools before saving factors."
+        ]
+       }
+      ]
+     }
+    ],
+    "different": [
+     {
+      "img": "https://framerusercontent.com/images/K98E6ggZFQwuvMqoR623LyQd4g.png",
+      "title": "Proprietary Metrics Library",
+      "body": [
+       "Access institutional-style metrics, factor exposures, risk characteristics, technical indicators, and proprietary research variables that go beyond traditional screening platforms."
+      ]
+     },
+     {
+      "img": "https://framerusercontent.com/images/MsLBgIXX5jBpr7tTSxFH7jkEa8.png",
+      "title": "Custom Score Equations",
+      "body": [
+       "Combine multiple metrics into custom scoring models using standardisation, transformations, and ranking methodologies to create proprietary alpha signals."
+      ]
+     }
+    ],
+    "thumb": "media/tour-wealth-management.jpg"
+   }
+  ]
+ }
+]

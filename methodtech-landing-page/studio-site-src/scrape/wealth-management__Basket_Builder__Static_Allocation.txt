@@ -1,0 +1,29 @@
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform 
+MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making.
+Scheme Analytics
+Basket Builder
+Build New Screen/Factor
+[VIDEO https://framerusercontent.com/assets/ksgj85xsAgQ8zwfuF0SSmo791KI.mp4]
+The Basket Builder enables users to construct, analyse, and evaluate weighted mutual fund portfolios using portfolio-level analytics and comparative diagnostics. The workflow allows users to combine multiple mutual funds into a single basket, assign allocation weights, configure benchmark context, and analyse how the blended portfolio behaves across returns, holdings correlation, risk decomposition, factor exposures, and holdings structure.
+Static Allocation
+Optimized Allocation
+Analytics Workspace
+<H2> Key Features
+Settings
+Set up the basket's identity under
+Settings
+— Fund Name, Scheme Name, Iteration Name, Benchmark, Plan Type, and Option Type (Direct/Regular, Growth/Dividend) — then add funds under
+Funds
+, where each scheme appears as its own card with an editable allocation weight.
+Fund Cards
+Narrow the universe instantly with AMC/fund-name search, category filters, and a fund-house dropdown — then open the Custom Fund Screener to build a named, saved view.
+Rebalance freely by adjusting individual weights, but portfolio analytics only run once the
+Total Weight
+across all selected funds reaches 100% — ensuring every basket you analyse is a complete, deployable allocation.

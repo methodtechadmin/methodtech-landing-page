@@ -1,0 +1,10 @@
+const {chromium}=require('/auto/scratch/asaoji/home/delphos/Packages/node/lib/node_modules/@playwright/cli/node_modules/playwright-core');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+const bad=[];p.on('pageerror',e=>bad.push('ERR '+e.message));p.on('response',r=>{if(r.status()>=400)bad.push(r.status()+' '+r.url())});
+await p.goto('http://localhost:8811/index.html');await p.waitForTimeout(4500);
+await p.evaluate(()=>{const s=document.querySelector('#story');window.scrollTo(0,s.offsetTop+(s.offsetHeight-innerHeight)*.85)});
+await p.waitForTimeout(4000);await p.screenshot({path:process.argv[2]+'/shots/reel-1.png'});
+await p.click('.play-pill',{force:true});await p.waitForTimeout(300);
+await p.evaluate(()=>document.querySelector('.reel-box video').pause());await p.waitForTimeout(1200);
+await p.screenshot({path:process.argv[2]+'/shots/reel-2.png'});
+console.log('problems:',bad.length?bad:'none');await b.close()})();

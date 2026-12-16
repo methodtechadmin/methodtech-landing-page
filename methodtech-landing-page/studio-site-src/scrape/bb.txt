@@ -1,0 +1,75 @@
+## STATIC Settings clicked=true
+
+## STATIC Fund Cards clicked=true
+
+## STATIC Total Weight clicked=true
+
+## AW WALK
+<H2> How MethodTech Fits Into the Investment Process
+Risk Model
+Alpha Machine
+Portfolio Construction
+Strategy Builder
+Analytics
+Wealth Management
+<H2> Hedge Fund-Grade Mutual Fund Intelligence & Portfolio Construction Platform 
+MethodTech’s wealth management platform combines hedge fund-grade analytics, fund screening and intelligence and portfolio construction into a unified platform for modern investment teams. From fund discovery and custom screening to basket construction and decomposition analytics, the platform enables structured, data-driven investment decision-making.
+Scheme Analytics
+Basket Builder
+Build New Screen/Factor
+[VIDEO https://framerusercontent.com/assets/ksgj85xsAgQ8zwfuF0SSmo791KI.mp4]
+The Basket Builder enables users to construct, analyse, and evaluate weighted mutual fund portfolios using portfolio-level analytics and comparative diagnostics. The workflow allows users to combine multiple mutual funds into a single basket, assign allocation weights, configure benchmark context, and analyse how the blended portfolio behaves across returns, holdings correlation, risk decomposition, factor exposures, and holdings structure.
+Static Allocation
+Optimized Allocation
+Analytics Workspace
+Run
+Compute One Day
+or
+Run Analytics
+on any basket, and the Analytics Workspace opens on six connected tabs — every one comparing your basket's
+Active
+,
+Benchmark
+, and
+Main
+behaviour side by side.
+<H2> Key Features
+Overview
+Get an instant read on performance with six headline KPI cards, each shown alongside the matching benchmark figure.
+A line chart plots the blended portfolio against the selected benchmark and individual constituent funds, with KPI/view selectors and one-click download.
+Holdings
+Portfolio Holdings
+breaks down every fund by scheme, holding value in INR crores, and portfolio weight.
+Pairwise Holdings Correlation
+shows how similarly each pair of funds behaves — the fastest way to spot real diversification versus hidden overlap.
+Risk Decomposition
+Compare
+Active
+,
+Benchmark
+, and
+Main
+risk values in one unified table to evaluate portfolio-level risk behaviour, benchmark-relative positioning, and concentration.
+Understand exactly how risk is generated across your blended allocation — before it becomes a surprise in a client review.
+Factor Exposure
+Factor Exposure helps analyze the portfolio’s exposure to key market, style, and industry factors, helping users understand its underlying investment themes.
+Spot portfolio tilts, concentration risk, and exposure imbalances that wouldn't be visible fund by fund.
+Analyze key factor exposures, with KPIs that let you compare the Active, Main, and Benchmark portfolios.
+Slicing N Dicing
+Slicing & Dicing breaks down portfolio exposure across dimensions like Market Cap, Sector, Industry, Liquidity, Risk, and Financial Type with KPIs for capital deployed and risk contributions across Active, Benchmark, and Main portfolios.
+For example, slicing by Market Cap and measuring Capital Deployed instantly shows Large Cap, Mid Cap, and Small Cap exposure across Active, Benchmark, and Main.
+Underlying Holdings
+Underlying Holdings look through your funds to see the underlying instruments driving the basket’s overall exposure and composition.
+Compare Active, Benchmark, and Main to catch unintended exposures or concentration that fund-level analysis alone would miss.
+## AW Performance Summary clicked=false
+
+## AW Portfolio Holdings clicked=true
+
+## AW Risk clicked=false
+
+## AW Factor Exposure clicked=true
+
+## AW Slicing N Dicing clicked=true
+
+## AW Underlying Holdings clicked=true
+
