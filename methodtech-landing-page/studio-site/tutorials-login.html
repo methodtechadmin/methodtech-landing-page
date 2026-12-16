@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorials — MethodTech</title>
+<meta name="description" content="Sign in with your MethodTech account to open the tutorials.">
+<link rel="icon" href="https://framerusercontent.com/images/5iKlFEcaXXIlpdnQ8WQ5RQGFl4c.png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="https://framerusercontent.com/images/EXfqQr79I5cP3Zs2un6U1HeY4.png" media="(prefers-color-scheme: dark)">
+<script>
+(()=>{ let t=null; try{t=localStorage.getItem('theme')}catch(e){}
+  if(t!=='light'&&t!=='dark') t='dark';
+  document.documentElement.dataset.theme=t; })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --ink:#0a0a0a; --blue:#0077c7; --muted:#5f6368;
+  --surface:#fff; --soft:#e6e9ee; --cta-bg:#0a0a0a; --cta-fg:#fff; --line:#dcdfe4;
+  --mono:"Fragment Mono",ui-monospace,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --gx:5vw; --hy:max(20px,4.6vh); --ctl:48px; --hdr:calc(var(--hy) + var(--ctl) + 12px);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#0a0a0a; --ink:#fff; --blue:#0099ff; --muted:#858585;
+  --surface:#141414; --soft:#1f1f1f; --cta-bg:#0099ff; --cta-fg:#0a0a0a; --line:#292929;
+  color-scheme:dark;
+}
+.theme-anim,.theme-anim *{transition:background-color .5s var(--ease),color .5s var(--ease),border-color .5s var(--ease)!important}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{min-height:100vh;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:var(--hy) var(--gx) 0;pointer-events:none}
+header>*{pointer-events:auto}
+header::before{content:"";position:absolute;inset:0 0 -28px;z-index:-1;pointer-events:none;
+  background:linear-gradient(var(--bg) 55%,color-mix(in srgb,var(--bg) 0%,transparent))}
+.logo{display:block;line-height:0;color:var(--ink)}
+.logo svg{display:block;height:clamp(16px,1.35vw,30px);width:auto}
+.nav-r{display:flex;gap:clamp(8px,1.1vw,28px);align-items:center}
+.pill{height:var(--ctl);padding:0 24px;border-radius:var(--ctl);display:inline-flex;align-items:center;gap:14px;font-size:16px;font-weight:500;text-transform:uppercase;letter-spacing:.01em;overflow:hidden;position:relative;white-space:nowrap}
+.pill.dark{background:var(--cta-bg);color:var(--cta-fg)}
+.pill.soft{background:var(--soft);color:var(--ink)}
+.pill .roll{display:block;height:1.2em;line-height:1.2em;overflow:hidden}
+.pill .roll b{display:block;font-weight:inherit;transition:transform .5s var(--ease)}
+.pill:hover .roll b{transform:translateY(-100%)}
+.pill .arr{width:6px;height:6px;border-radius:50%;background:currentColor;transition:transform .5s var(--ease)}
+.pill:hover .arr{transform:scale(1.6)}
+.round{width:var(--ctl);padding:0;justify-content:center}
+.theme-ico{width:38%;aspect-ratio:1;border-radius:50%;border:2px solid currentColor;
+  background:linear-gradient(90deg,currentColor 50%,transparent 50%);transition:transform .7s var(--ease)}
+[data-theme="dark"] .theme-ico{transform:rotate(180deg)}
+.round:hover .theme-ico{transform:rotate(-25deg)}
+[data-theme="dark"] .round:hover .theme-ico{transform:rotate(155deg)}
+.dots{display:flex;gap:3px}
+.dots i{width:7px;height:7px;border-radius:50%;background:currentColor;display:block;transition:transform .5s var(--ease)}
+body.menu-open .dots i:first-child{transform:translateX(5px)}
+body.menu-open .dots i:last-child{transform:translateX(-5px)}
+
+#menu{position:fixed;top:calc(var(--hy) + var(--ctl) + 12px);right:var(--gx);z-index:49;width:min(400px,calc(100vw - 64px));display:flex;flex-direction:column;gap:8px;pointer-events:none}
+#menu .card{background:var(--surface);border-radius:14px;padding:24px;opacity:0;transform:translateY(-20px) scale(.96);transform-origin:top right;transition:.6s var(--ease)}
+body.menu-open #menu{pointer-events:auto}
+body.menu-open #menu .card{opacity:1;transform:none}
+body.menu-open #menu .card:nth-child(2){transition-delay:.06s}
+body.menu-open #menu .card:nth-child(3){transition-delay:.12s}
+#menu nav a{display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:500;letter-spacing:-.025em;padding:4px 0}
+#menu nav a::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue);transform:scale(0);transition:transform .4s var(--ease)}
+#menu nav a:hover::after{transform:scale(1)}
+#menu h4{font-size:17px;font-weight:500;letter-spacing:-.02em;margin-bottom:12px}
+.field{display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.field input{flex:1;min-width:0;border:0;outline:0;background:none;padding:12px 0;font:inherit;font-size:15px}
+#menu .labs{display:flex;justify-content:space-between;background:var(--cta-bg);color:var(--cta-fg);font-size:16px;font-weight:500}
+
+.login{flex:1;display:grid;place-items:center;padding:calc(var(--hdr) + 24px) var(--gx) 48px}
+.panel{width:min(440px,100%)}
+.eyebrow{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{margin-top:14px;font-size:clamp(40px,5vw,64px);font-weight:500;letter-spacing:-.045em;line-height:1}
+.lede{margin-top:14px;max-width:36em;color:var(--muted);font-size:16px;line-height:1.45}
+form{margin-top:32px;display:flex;flex-direction:column;gap:18px}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}
+.login input{height:52px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 16px;font-size:16px}
+.login input::placeholder{color:color-mix(in srgb,var(--muted) 80%,transparent)}
+.err{min-height:1.35em;color:#e23b3b;font-size:14px;line-height:1.35}
+.submit{height:52px;border-radius:999px;background:var(--cta-bg);color:var(--cta-fg);font-size:16px;font-weight:500}
+.submit:disabled{opacity:.65;cursor:progress}
+footer{padding:0 var(--gx) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.02em}
+@media (max-width:720px){
+  :root{--gx:18px}
+  header .nav-r > a.pill{display:none}
+  .pill{padding:0 16px}
+  #menu nav a{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html" aria-label="MethodTech home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138.102 19.018" overflow="visible" role="img" aria-hidden="true"><path d="M 2.905 6.762 L 2.905 18.788 L 0 18.788 L 0 0.214 L 3.924 0.214 L 9.606 15.247 L 15.466 0.214 L 19.212 0.214 L 19.212 18.788 L 16.307 18.788 L 16.307 5.462 L 11.058 18.788 L 8.103 18.788 L 2.905 5.462 Z M 34.066 11.756 L 34.066 12.699 L 23.059 12.699 C 23.212 13.871 23.67 14.813 24.384 15.502 C 25.097 16.189 26.04 16.546 27.187 16.546 C 28.027 16.546 28.741 16.342 29.352 15.96 C 29.964 15.578 30.448 15.043 30.754 14.355 C 30.881 14.075 30.958 13.947 30.958 13.947 L 33.607 14.737 C 33.123 16.087 32.334 17.132 31.212 17.897 C 30.117 18.661 28.766 19.018 27.187 19.018 C 25.072 19.018 23.365 18.381 22.142 17.056 C 20.893 15.705 20.256 13.973 20.256 11.807 C 20.256 9.59 20.893 7.807 22.142 6.482 C 23.39 5.131 25.072 4.469 27.187 4.469 C 29.276 4.469 30.958 5.131 32.206 6.507 C 33.404 7.832 34.041 9.59 34.066 11.756 Z M 23.161 10.278 L 31.212 10.278 C 30.983 9.259 30.499 8.443 29.786 7.832 C 29.098 7.22 28.231 6.94 27.187 6.94 C 26.116 6.94 25.225 7.22 24.537 7.832 C 23.849 8.418 23.39 9.259 23.161 10.278 Z M 43.216 7.348 L 38.757 7.348 L 38.757 14.304 C 38.757 14.89 38.91 15.374 39.266 15.731 C 39.598 16.087 40.031 16.266 40.591 16.266 L 43.216 16.266 L 43.216 18.788 L 40.489 18.788 C 39.113 18.788 38.018 18.381 37.228 17.565 C 36.413 16.775 36.005 15.68 36.005 14.304 L 36.005 7.348 L 33.814 7.348 L 33.814 4.876 L 36.005 4.876 L 36.005 1.851 L 38.757 0.214 L 38.757 4.876 L 43.216 4.876 Z M 47.282 10.711 L 47.282 18.788 L 44.555 18.788 L 44.555 1.851 L 47.282 0.214 L 47.282 6.482 C 48.301 5.208 49.626 4.571 51.257 4.571 C 54.875 4.571 56.684 6.558 56.684 10.584 L 56.684 18.788 L 53.957 18.788 L 53.957 10.711 C 53.957 9.437 53.728 8.52 53.321 7.934 C 52.913 7.322 52.148 7.042 51.053 7.042 C 49.855 7.042 48.938 7.348 48.275 7.985 C 47.613 8.622 47.282 9.539 47.282 10.711 Z M 64.311 19.018 C 62.273 19.018 60.617 18.381 59.419 17.056 C 58.222 15.756 57.636 14.075 57.636 11.832 C 57.636 9.59 58.222 7.832 59.419 6.507 C 60.617 5.208 62.273 4.571 64.311 4.571 C 66.375 4.571 68.006 5.208 69.204 6.533 C 70.401 7.832 71.013 9.616 71.013 11.832 C 71.013 14.075 70.401 15.756 69.204 17.056 C 68.006 18.381 66.375 19.018 64.311 19.018 Z M 61.407 8.316 C 60.719 9.182 60.362 10.355 60.362 11.832 C 60.362 13.336 60.719 14.406 61.407 15.247 C 62.095 16.113 63.063 16.546 64.311 16.546 C 65.56 16.546 66.528 16.113 67.216 15.247 C 67.929 14.38 68.261 13.31 68.261 11.832 C 68.261 10.354 67.929 9.182 67.216 8.342 C 66.528 7.45 65.56 7.017 64.311 7.017 C 63.063 7.017 62.095 7.45 61.407 8.316 Z M 82.537 1.851 L 85.263 0.214 L 85.263 18.788 L 82.741 18.788 L 82.741 16.801 C 81.543 18.279 80.065 19.018 78.333 19.018 C 76.371 19.018 74.791 18.355 73.619 17.056 C 72.472 15.756 71.886 14.049 71.886 11.858 C 71.886 9.565 72.447 7.781 73.568 6.507 C 74.689 5.208 76.269 4.571 78.307 4.571 C 79.989 4.571 81.39 5.131 82.537 6.278 Z M 82.537 11.858 L 82.537 11.654 C 82.537 10.176 82.155 9.029 81.441 8.214 C 80.702 7.399 79.708 6.991 78.46 6.991 C 77.237 6.991 76.294 7.424 75.632 8.291 C 74.944 9.131 74.613 10.304 74.613 11.807 C 74.613 13.285 74.969 14.406 75.657 15.272 C 76.371 16.139 77.339 16.571 78.587 16.571 C 79.836 16.571 80.804 16.164 81.492 15.349 C 82.18 14.533 82.537 13.387 82.537 11.858 Z M 100.079 0 L 100.079 1.071 L 94.036 1.071 L 94.036 18.588 L 92.863 18.588 L 92.863 1.071 L 86.846 1.071 L 86.846 0 Z M 105.184 4.36 C 106.255 4.36 107.198 4.564 108.065 4.921 C 108.907 5.304 109.595 5.839 110.131 6.476 C 110.666 7.114 111.074 7.853 111.355 8.669 C 111.635 9.485 111.788 10.327 111.788 11.245 L 111.788 11.933 L 99.677 11.933 C 99.728 13.718 100.237 15.095 101.232 16.166 C 102.226 17.237 103.527 17.772 105.184 17.772 C 106.382 17.772 107.402 17.491 108.244 16.931 C 109.085 16.37 109.723 15.554 110.156 14.508 C 110.284 14.253 110.335 14.1 110.335 14.1 L 111.406 14.355 C 110.921 15.783 110.156 16.88 109.111 17.644 C 108.04 18.409 106.739 18.817 105.184 18.817 C 103.144 18.817 101.538 18.154 100.339 16.829 C 99.116 15.503 98.529 13.845 98.529 11.678 C 98.529 9.46 99.141 7.7 100.339 6.349 C 101.538 5.023 103.144 4.36 105.184 4.36 Z M 105.184 5.38 C 103.603 5.38 102.328 5.89 101.359 6.884 C 100.365 7.879 99.83 9.23 99.702 10.913 L 110.666 10.913 C 110.59 9.281 110.054 7.955 109.06 6.935 C 108.065 5.915 106.79 5.38 105.184 5.38 Z M 119.239 18.817 C 117.2 18.817 115.593 18.154 114.446 16.829 C 113.273 15.528 112.712 13.871 112.712 11.678 C 112.712 9.409 113.298 7.624 114.446 6.323 C 115.619 5.023 117.2 4.36 119.239 4.36 C 120.846 4.36 122.172 4.768 123.217 5.584 C 124.288 6.374 125.027 7.522 125.435 8.975 L 124.339 9.307 L 124.212 8.822 C 123.804 7.726 123.192 6.859 122.325 6.272 C 121.483 5.686 120.438 5.38 119.239 5.38 C 117.557 5.38 116.231 5.941 115.287 7.063 C 114.318 8.21 113.859 9.74 113.859 11.678 C 113.859 13.565 114.344 14.993 115.287 16.115 C 116.256 17.211 117.582 17.772 119.239 17.772 C 120.514 17.772 121.585 17.466 122.478 16.829 C 123.345 16.191 123.957 15.248 124.314 14.075 C 124.339 13.947 124.441 13.565 124.441 13.565 L 125.537 13.845 C 125.18 15.426 124.441 16.65 123.345 17.517 C 122.274 18.384 120.897 18.817 119.239 18.817 Z M 133.028 4.36 C 134.787 4.36 136.062 4.896 136.878 5.941 C 137.694 6.986 138.102 8.516 138.102 10.531 L 138.102 18.588 L 137.006 18.588 L 137.006 10.531 C 137.006 8.822 136.7 7.547 136.088 6.68 C 135.45 5.814 134.43 5.38 133.028 5.38 C 129.968 5.38 128.413 6.935 128.413 10.021 L 128.413 18.588 L 127.317 18.588 L 127.317 0 L 128.413 0 L 128.413 6.935 C 129.305 5.227 130.835 4.36 133.028 4.36 Z" fill="currentColor"></path></svg></a>
+  <div class="nav-r">
+    <button class="pill soft round theme-btn" aria-label="Switch to dark mode" title="Switch theme"><span class="theme-ico"></span></button>
+    <a class="pill dark" href="https://app.methodtech.in/login" aria-label="Log in"><span class="roll"><b>Log in</b><b>Log in</b></span><span class="arr"></span></a>
+    <button class="pill soft menu-btn" aria-label="Toggle menu"><span class="roll"><b class="mlabel">Menu</b><b class="mlabel">Menu</b></span><span class="dots"><i></i><i></i></span></button>
+  </div>
+</header>
+
+<div id="menu">
+  <div class="card"><nav>
+    <a href="index.html#work">Platform</a><a href="https://app.methodtech.in/risk-model/factor-summary">Risk Model</a><a href="index.html#about">Use Cases</a><a href="index.html#team">About Us</a><a href="tutorials-login.html" aria-current="page">Tutorials</a>
+  </nav></div>
+  <div class="card"><h4>Book a demo</h4><div class="field"><input placeholder="Your work email" aria-label="Email"><a class="pill dark" style="height:36px" href="https://bookings.cloud.microsoft/book/MethodTech1@methodtech.in/?ismsaljsauthenabled" aria-label="Request demo">→</a></div></div>
+  <a class="card labs" href="https://app.methodtech.in/login"><span>Log In</span><span>↗</span></a>
+</div>
+
+<main class="login">
+  <div class="panel">
+    <p class="eyebrow">Tutorials</p>
+    <h1>Sign in</h1>
+    <p class="lede">Use your MethodTech account. After login you go straight to the tutorials.</p>
+    <form id="login" novalidate>
+      <label>Email
+        <input id="email" name="email" type="email" autocomplete="username" required placeholder="name@company.com">
+      </label>
+      <label>Password
+        <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Password">
+      </label>
+      <p class="err" id="error" role="alert"></p>
+      <button class="submit" id="submit" type="submit"><span id="submit-label">Login</span></button>
+    </form>
+  </div>
+</main>
+
+<footer>
+  <span>support@methodtech.in</span>
+  <span>© 2026 MethodTech · Mumbai, India</span>
+</footer>
+
+<script>
+const API = "https://api.methodtech.in/api/v1/token";
+const WORDPRESS = "https://methodtech.blog/auth-login?token=";
+const form = document.querySelector("#login");
+const err = document.querySelector("#error");
+const btn = document.querySelector("#submit");
+const label = document.querySelector("#submit-label");
+
+function setMenu(open){
+  document.body.classList.toggle("menu-open", open);
+  document.querySelectorAll(".mlabel").forEach(b => { b.textContent = open ? "Close" : "Menu"; });
+}
+document.querySelector(".menu-btn").addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+document.addEventListener("click", e => {
+  if (document.body.classList.contains("menu-open") && !e.target.closest("#menu,.menu-btn")) setMenu(false);
+});
+const root = document.documentElement;
+const themeBtn = document.querySelector(".theme-btn");
+const syncThemeLabel = () => themeBtn.setAttribute("aria-label", `Switch to ${root.dataset.theme === "dark" ? "light" : "dark"} mode`);
+syncThemeLabel();
+themeBtn.addEventListener("click", () => {
+  const next = root.dataset.theme === "dark" ? "light" : "dark";
+  root.classList.add("theme-anim");
+  setTimeout(() => root.classList.remove("theme-anim"), 600);
+  root.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch (e) {}
+  syncThemeLabel();
+});
+
+const params = new URLSearchParams(location.search);
+if (params.get("error") === "invalid_token") {
+  err.textContent = "That sign-in link was rejected. Sign in again.";
+  history.replaceState(null, "", location.pathname);
+}
+
+function detailMessage(body){
+  if (!body) return "Login failed";
+  if (typeof body.detail === "string" && body.detail) return body.detail;
+  if (Array.isArray(body.username) && body.username[0]) return body.username[0];
+  if (Array.isArray(body.password) && body.password[0]) return body.password[0];
+  return "Login failed";
+}
+
+function saveSession(data){
+  sessionStorage.setItem("mt_access", data.access);
+  sessionStorage.setItem("mt_refresh", data.refresh);
+  sessionStorage.setItem("mt_access_exp", String(Date.now() + (data.access_token_duration ?? 3600) * 1000));
+  if (data.email) sessionStorage.setItem("mt_email", data.email);
+  if (data.sidebarConfigTag) sessionStorage.setItem("mt_sidebar_tag", data.sidebarConfigTag);
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (btn.disabled) return;
+  const email = form.email.value.trim();
+  const password = form.password.value;
+  if (!email || !password) {
+    err.textContent = "Enter your email and password.";
+    return;
+  }
+  err.textContent = "";
+  btn.disabled = true;
+  label.textContent = "Signing in…";
+  try {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ username: email, password })
+    });
+    const body = await res.json().catch(() => null);
+    if (!res.ok) throw new Error(detailMessage(body));
+    if (!body || !body.access) throw new Error("Login failed");
+    saveSession(body);
+    location.assign(WORDPRESS + encodeURIComponent(body.access));
+  } catch (ex) {
+    err.textContent = ex instanceof TypeError
+      ? "Could not reach MethodTech. Open this page on www.methodtech.in and try again."
+      : (ex.message || "Login failed");
+    btn.disabled = false;
+    label.textContent = "Login";
+  }
+});
+</script>
+</body>
+</html>
